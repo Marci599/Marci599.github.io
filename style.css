@@ -140,8 +140,8 @@
         --text-color-semi-transparent: rgba(255, 255, 255, 0.5);
         --text-color-transparent: rgba(255, 255, 255, 0);
 
-        --primary-color: #6eb9f5;
-        --primary-overlay: brightness(0) saturate(100%) invert(72%) sepia(14%) saturate(3999%) hue-rotate(180deg) brightness(103%) contrast(92%);
+        --primary-color: var(--dark-primary-color);
+        --primary-overlay: var(--dark-primary-overlay);
 
         --primary-text-color: black;
 
@@ -154,15 +154,15 @@
         --surface-high-color: rgb(53, 70, 85);
         --surface-highest-color: rgb(61, 83, 100);
 
-        --outline-color: rgba(255, 255, 255, 0.75);
+        --outline-color: var(--dark-outline-color);
 
         --surface-text-color: white;
 
         --white-overlay: invert(98%) sepia(0%) saturate(879%) hue-rotate(159deg) brightness(111%) contrast(100%);
         --black-overlay: invert(0%);
 
-        --hover-brightness: brightness(85%);
-        --click-brightness: brightness(70%);
+        --hover-brightness: var(--dark-hover-brightness);
+        --click-brightness: var(--dark-click-brightness);
 
         --hover-brightness-inverse: brightness(115%);
         --click-brightness-inverse: brightness(130%);
@@ -170,8 +170,8 @@
         --hover-brightness-inverse-value: 115%;
         --click-brightness-inverse-value: 130%;
 
-        --hover-background-color: rgba(255, 255, 255, 0.1);
-        --click-background-color: rgba(255, 255, 255, 0.2);
+        --hover-background-color: var(--dark-hover-background-color);
+        --click-background-color: var(--dark-click-background-color);
     }
 
 
@@ -191,7 +191,7 @@
 
 .tooltip {
     position: relative;
-    z-index: 99999 !important;
+    z-index: 99999;
 }
 
 .banner-foreground .tooltip {
@@ -208,13 +208,13 @@
     pointer-events: none;
     opacity: 0;
     transition: opacity 0.5s;
-    z-index: 99999 !important;
+    z-index: 99999;
     top: 100%;
 
 
     margin-top: 5px;
 
-    font-size: medium !important;
+    font-size: medium;
     visibility: hidden;
     background-color: var(--text-color);
     color: var(--primary-text-color);
@@ -226,8 +226,8 @@
     transform: translateX(-50%);
     width: max-content;
 
-    font-weight: normal !important;
-    text-shadow: none !important;
+    font-weight: normal;
+    text-shadow: none;
 }
 
 .tooltip:hover .tooltiptext {
@@ -247,12 +247,8 @@
 }
 
 .tooltiptext ul {
-    padding-left: 20px !important;
-    text-align: left !important;
-}
-
-div:not(.main-content, .main-scroll-area) {
-    font-size: 0px;
+    padding-left: 20px;
+    text-align: left;
 }
 
 li,
@@ -353,7 +349,7 @@ body {
 @media (min-width: 547px) {
 
 
-    
+
     ::-webkit-scrollbar {
         width: var(--scroll-bar-size);
         height: var(--scroll-bar-size);
@@ -382,9 +378,6 @@ body {
 
 }
 
-p {
-    font-size: medium;
-}
 
 p,
 h1,
@@ -413,7 +406,7 @@ h3 {
 h4 {
     margin-top: var(--text-margin);
     font-weight: var(--semibold);
-    font-size: large !important;
+    font-size: large;
 }
 
 a {
@@ -534,55 +527,47 @@ button,
 }
 
 .dialog-header>img {
-    height: 40px !important;
-    width: 40px !important;
-    margin-left: var(--container-small-margin) !important;
-    margin-right: var(--text-margin) !important;
-    margin-top: 0px !important;
-    margin-bottom: 0px !important;
-
+    height: 40px;
+    width: 40px;
+    margin: 0 var(--text-margin) 0 var(--container-small-margin);
 }
 
 .dialog-header>h3 {
-    margin-bottom: 0px !important;
-    margin-top: 0px !important;
+    margin-top: 0px;
+    margin-bottom: 0px;
 }
 
-.dialog-header>button {
-
+.dialog-header>button,
+.image-zoom-close {
     border: none;
-    margin-left: auto !important;
+    margin: 0 0 0 auto;
     padding: var(--button-padding-vertical);
-    margin-bottom: 0px !important;
-    margin-top: 0px !important;
-    margin-right: 0px !important;
     width: 50px;
     height: 50px;
+}
 
+.dialog-header>button>img,
+.image-zoom-close>img {
+    height: 30px !important;
+    width: 30px;
+    margin: 0;
 }
 
 .dialog-header>button>img {
-    height: 30px !important;
-    width: 30px !important;
-    margin-left: 0px !important;
-    margin-right: 0px !important;
-    margin-top: 0px !important;
-    margin-bottom: 0px !important;
     filter: var(--black-overlay);
-
 }
 
 dialog>.cards.vertical>a {
-    width: 100% !important;
+    width: 100%;
 
 }
 
 dialog>.cards.vertical>a>div {
-    justify-content: flex-start !important;
+    justify-content: flex-start;
 }
 
 dialog>.cards.vertical>a>div>img {
-    border-radius: 50% !important;
+    border-radius: 50%;
 }
 
 button:hover,
@@ -618,8 +603,8 @@ button:active,
 }
 
 .secondary {
-    background-color: var(--secondary-color) !important;
-    color: var(--secondary-text-color) !important;
+    background-color: var(--secondary-color);
+    color: var(--secondary-text-color);
 }
 
 .primary:hover,
@@ -656,7 +641,7 @@ button.owl-prev:active {
     text-align: center;
     padding: var(--chip-padding) !important;
     text-decoration: none;
-    font-size: small !important;
+    font-size: small;
 }
 
 .chip-group>a {
@@ -703,11 +688,11 @@ button.owl-prev:active {
 }
 
 .toolbar>h1 {
-    color: var(--primary-color) !important;
+    color: var(--primary-color);
 }
 
 .toolbar:hover {
-    text-decoration: none !important;
+    text-decoration: none;
 }
 
 #logo {
@@ -728,18 +713,18 @@ button.owl-prev:active {
 }
 
 .banner-foreground {
-    display: flex !important;
+    display: flex;
     position: absolute;
     z-index: 10;
-    height: 100% !important;
-    min-width: 0px !important;
+    height: 100%;
+    min-width: 0px;
     align-items: stretch !important;
-    justify-content: space-evenly !important;
+    justify-content: space-evenly;
 }
 
 .banner-foreground>div.image-container {
 
-    display: flex !important;
+    display: flex;
     margin-left: 25px;
     margin-right: 100px;
     align-self: stretch;
@@ -749,12 +734,9 @@ button.owl-prev:active {
 
 }
 
-.icon-banner, .banner-foreground>div.image-container>img {
-    animation-name: floatFromRight;
-    animation-duration: 1s;
-    animation-iteration-count: 1;
-    animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
-
+.icon-banner,
+.banner-foreground>div.image-container>img {
+    animation: floatFromRight 1s cubic-bezier(0.075, 0.82, 0.165, 1);
 }
 
 .img-group {
@@ -765,25 +747,22 @@ button.owl-prev:active {
 
 
 
-.img-group>img:nth-child(2) {
-    flex: 3;
-    width: 1% !important;
-    display: flex;
-    object-fit: cover;
-    border-radius: 0px;
-    z-index: 2;
-    box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.66);
-}
-
-.img-group>img,
-.img-group>img:last-child {
+.img-group>img {
     flex: 2;
     width: 1% !important;
     display: flex;
     object-fit: cover;
     border-radius: 0px;
-    box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.66);
+}
 
+/* the middle image of three sits in front */
+.img-group>img:nth-child(2) {
+    z-index: 2;
+}
+
+.img-group>img:nth-child(2):not(:last-child) {
+    flex: 3;
+    box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.66);
 }
 
 @keyframes floatFromRight {
@@ -814,7 +793,7 @@ button.owl-prev:active {
 
 
     min-width: 0px;
-    width: unset !important;
+    width: unset;
     object-fit: contain;
 }
 
@@ -830,11 +809,7 @@ button.owl-prev:active {
     align-self: center;
     color: white;
     min-width: 0px;
-
-    animation-name: floatFromLeft;
-    animation-duration: 1s;
-    animation-iteration-count: 1;
-    animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+    animation: floatFromLeft 1s cubic-bezier(0.075, 0.82, 0.165, 1);
 }
 
 .banner-foreground.jesus>div:not(.image-container) {
@@ -844,7 +819,7 @@ button.owl-prev:active {
 }
 
 .banner-foreground.jesus>div.image-container {
-    height: unset !important;
+    height: unset;
 }
 
 .banner-foreground>div {
@@ -892,23 +867,15 @@ button.owl-prev:active {
 }
 
 .medium-image {
-    max-width: 300px;
-    width: 300px;
-    max-height: 300px;
-    height: 300px;
-    min-width: auto;
-    border-radius: 25px;
-    display: block;
-
-    align-self: flex-start;
-    object-fit: cover;
-}
-
-.medium-image {
     width: 200px;
     height: 200px;
     max-width: 200px;
     max-height: 200px;
+    min-width: auto;
+    border-radius: 25px;
+    display: block;
+    align-self: flex-start;
+    object-fit: cover;
 }
 
 .large-image-container>img {
@@ -924,8 +891,8 @@ button.owl-prev:active {
 }
 
 .larger-image {
-    display: flex !important;
-    align-self: stretch !important;
+    display: flex;
+    align-self: stretch;
     flex: 1;
     width: 0px;
     height: 400px;
@@ -945,7 +912,7 @@ button.owl-prev:active {
 .arrow-container {
     display: block;
     width: 100%;
-    height: 50px !important;
+    height: 50px;
     position: relative;
     transition: background-color var(--transition-speed);
 }
@@ -969,33 +936,24 @@ a.arrow-container:active>.circle {
     background-color: var(--click-background-color);
 }
 
-.arrow {
-
-    width: 50px;
-    height: 50px;
-    filter: var(--white-overlay);
-    animation-name: floating;
-    animation-duration: 2s;
-    animation-iteration-count: infinite;
-    animation-timing-function: ease-in-out;
+.arrow,
+.arrow-bg {
     position: absolute;
     top: 0;
     left: calc(50% - 25px);
+    width: 50px;
+    height: 50px;
+}
+
+.arrow {
+    filter: var(--white-overlay);
+    animation: floating 2s ease-in-out infinite;
 }
 
 .arrow-bg {
-
-    width: 50px;
-    height: 50px;
-    animation-name: pulsing;
-    animation-duration: 2s;
-    animation-iteration-count: infinite;
-    animation-timing-function: ease-in-out;
     border-radius: 100%;
-    position: absolute;
-    top: 0;
-    left: calc(50% - 25px);
     filter: blur(5px);
+    animation: pulsing 2s ease-in-out infinite;
 }
 
 @keyframes pulsing {
@@ -1029,8 +987,8 @@ a.arrow-container:active>.circle {
 .webbar {
     display: flex;
     background-color: var(--surface-color);
-    max-width: 100vw !important;
-    width: 100vw !important;
+    max-width: 100vw;
+    width: 100vw;
     box-shadow: var(--box-shadow);
     z-index: 100;
 
@@ -1054,7 +1012,7 @@ a.arrow-container:active>.circle {
 
 .bottombar>div>* {
 
-    font-size: small !important;
+    font-size: small;
 }
 
 .bottombar>div>a {
@@ -1070,7 +1028,7 @@ a.arrow-container:active>.circle {
     margin: auto;
     display: flex;
     max-width: var(--page-width);
-    width: unset !important;
+    width: unset;
     flex: 1;
     padding-left: calc(var(--toolbar-height) - var(--button-padding-vertical) + var(--text-margin));
 }
@@ -1080,12 +1038,9 @@ a.arrow-container:active>.circle {
     height: calc(var(--toolbar-height) - (var(--text-margin) + var(--button-padding-vertical))* 2);
     width: calc(var(--toolbar-height) - (var(--text-margin) + var(--button-padding-vertical)) * 2);
     padding: var(--button-padding-vertical);
-    margin-left: var(--text-margin) !important;
-    margin-top: var(--text-margin) !important;
-    margin-bottom: var(--text-margin) !important;
+    margin: var(--text-margin) calc(var(--text-margin) * 2) var(--text-margin) var(--text-margin);
     border-radius: 100%;
     transition: background-color var(--transition-speed);
-    margin-right: calc(var(--text-margin) * 2);
 
 }
 
@@ -1113,7 +1068,7 @@ a.arrow-container:active>.circle {
     max-width: var(--page-width);
     padding-left: 10px;
     padding-right: 10px;
-    padding-bottom: 20px !important;
+    padding-bottom: 20px;
     min-height: calc(100dvh - var(--toolbar-height) - var(--page-padding)*2 - var(--container-margin)*2);
 }
 
@@ -1137,15 +1092,13 @@ a.arrow-container:active>.circle {
     border-radius: 0px;
 }
 
+/* .banner.jesus>img is listed on purpose: its higher specificity keeps this height on mobile too */
 .banner>img,
 .banner.jesus>img {
     height: calc(100dvh - var(--toolbar-height) - var(--arrow-height) + 4vh);
     object-fit: cover;
     filter: brightness(50%) blur(1vh);
-    margin-left: -3vh;
-    margin-right: -3vh;
-    margin-top: -3vh;
-    margin-bottom: -3vh;
+    margin: -3vh;
     width: calc(100vw + 4vh);
 }
 
@@ -1155,11 +1108,11 @@ a.arrow-container:active>.circle {
 }
 
 .icon-banner{
-    flex: 0 !important;
-    width: 300px !important;
-    height: 300px !important;
-    vertical-align: middle !important;
-    align-self: center !important;
+    flex: 0;
+    width: 300px;
+    height: 300px;
+    vertical-align: middle;
+    align-self: center;
 }
 
 
@@ -1180,10 +1133,9 @@ a.arrow-container:active>.circle {
 }
 
 .tab {
-        transition: all 200ms;
+    transition: all 200ms;
     text-align: center;
     white-space: nowrap;
-    text-decoration: none;
     padding-left: var(--container-margin);
     padding-right: var(--container-margin);
     display: flex;
@@ -1206,27 +1158,23 @@ a.arrow-container:active>.circle {
 
 .tab.selected {
     background-size: 0 2px, 100% 2px;
-    
+
     color: var(--primary-color) !important;
 
 }
 
-.tab.inside{
- 
+.tab.inside {
     color: var(--text-color) !important;
-    background:
+    background-image:
         linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0)),
         linear-gradient(to right, var(--text-color), var(--text-color), var(--text-color));
-    background-size: 100% 2px, 0 2px;
-    background-position: 100% 100%, 50% 100%;
-    background-repeat: no-repeat;
-   background-size: 0 2px, 100% 2px;
+    background-size: 0 2px, 100% 2px;
 }
 
 .tab:hover {
     background-color: var(--surface-higher-color);
     box-shadow: var(--box-shadow);
-    
+
 }
 
 
@@ -1238,15 +1186,10 @@ a.arrow-container:active>.circle {
 }
 
 .tab.inside:active {
-    
-
-        background:
+    background-image:
         linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0)),
         linear-gradient(to right, var(--primary-color), var(--primary-color), var(--primary-color));
-    background-size: 0 2px, 75% 2px;
-    background-position: 100% 100%, 50% 100%;
-    background-repeat: no-repeat;
-       background-color: var(--surface-higher-color);
+    background-color: var(--surface-higher-color);
 }
 
 
@@ -1256,11 +1199,10 @@ a.arrow-container:active>.circle {
 }
 
 .include-my-head {
-    margin-top: 34.55px !important;
+    margin-top: 34.55px;
 }
 
 .personal-border {
-    font-size: medium !important;
     font-weight: 500;
     margin-top: var(--big-space);
     margin-bottom: var(--big-space);
@@ -1297,14 +1239,14 @@ a.arrow-container:active>.circle {
 }
 
 .cards.vertical {
-    flex-direction: column !important;
+    flex-direction: column;
 }
 
 .cards>a {
     display: flex;
     flex: 1;
-    color: var(--text-color) !important;
-    text-decoration: none !important;
+    color: var(--text-color);
+    text-decoration: none;
     transition: filter var(--transition-speed);
 }
 
@@ -1400,10 +1342,6 @@ div:not(.image-cards)>div>.summary-container {
 
 }
 
-div.image-cards>div {
-    flex: 1;
-}
-
 .owl-carousel,
 .owl-carousel .summary-container {
     cursor: grab;
@@ -1441,11 +1379,10 @@ div.image-cards>div {
     top: 12px;
     pointer-events: none;
     z-index: 1;
-    font-size: medium !important;
 }
 
-video{ 
-    border-radius: var(--border-radius);   
+video{
+    border-radius: var(--border-radius);
     display: block;
     height: 300px;
     aspect-ratio: 16/9;
@@ -1543,8 +1480,7 @@ a.summary-container::before {
 }
 
 a.summary-container:hover::before {
-    border: 0 solid var(--select-color);
-    border-width: 2.5px;
+    border: 2.5px solid var(--select-color);
 }
 
 a.summary-container:hover {
@@ -1559,25 +1495,24 @@ a.summary-container:hover img:not(.background) {
 }
 
 a.summary-container.dark::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.2);
-  border-radius: var(--border-radius);
-  pointer-events: none;
-  z-index: 2;
+content: "";
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background-color: rgba(0, 0, 0, 0.2);
+border-radius: var(--border-radius);
+pointer-events: none;
+z-index: 2;
 }
 
 a.summary-container:hover img.background{
-  filter: brightness(calc(33% + (var(--hover-brightness-inverse-value) - 100%))) blur(25px);
+filter: brightness(calc(33% + (var(--hover-brightness-inverse-value) - 100%))) blur(25px);
 }
 
 a.summary-container:active::before {
-    border: 0 solid var(--select-color);
-    border-width: 5px;
+    border: 5px solid var(--select-color);
 }
 
 a.summary-container:active {
@@ -1591,7 +1526,7 @@ a.summary-container:active img:not(.background) {
 }
 
 a.summary-container:active img.background{
-  filter: brightness(calc(33% + (var(--click-brightness-inverse-value) - 100%))) blur(25px);
+filter: brightness(calc(33% + (var(--click-brightness-inverse-value) - 100%))) blur(25px);
 }
 
 
@@ -1609,7 +1544,7 @@ a.summary-container .img-group > img:not(.ignore):first-child,
 a.summary-container .img-group > img:not(.ignore):last-child {
 
     scale: 1.06;
-     z-index: 2;
+    z-index: 2;
 }
 
 a.summary-container:hover .img-group > img:not(.ignore):first-child,
@@ -1711,7 +1646,7 @@ b {
 .owl-carousel .owl-nav button.owl-prev span,
 .owl-carousel .owl-nav button.owl-next span {
     margin-top: 0px !important;
-    font-size: 40px !important;
+    font-size: 40px;
     font-weight: 300;
     padding-left: 16.46px;
     padding-right: 16.46px;
@@ -1744,7 +1679,6 @@ b {
     text-align: center;
     font-size: large;
     padding-top: var(--big-space) !important;
-    z-index: 3;
 }
 
 a.summary-container>img:last-child {
@@ -1761,7 +1695,7 @@ a.summary-container>img:last-child {
 .summary-container.jesus>p {
 
 
-    padding-top: var(--big-space) !important;
+    padding-top: var(--big-space);
 }
 
 .summary-container.center>div,
@@ -1771,12 +1705,8 @@ a.summary-container>img:last-child {
     height: 100%;
     display: flex;
     flex-direction: column;
-    justify-content: center !important;
-    background: none !important;
-}
-
-.summary-container>h2 {
-    width: 100%;
+    justify-content: center;
+    background: none;
 }
 
 
@@ -1876,7 +1806,7 @@ a.interactible-panel:hover{
 .interactible-panel>div.indicator {
     position: absolute;
     top: 0;
-    
+
     width: calc(100% - var(--scroll-bar-size)) !important;
     max-width:  var(--page-width) !important;
 
@@ -1926,31 +1856,31 @@ a.interactible-panel:hover{
 }
 
 .interactible-panel:hover>div.open.indicator {
-  
+
     transform: translate(0px, 0px);
 }
 
 .interactible-panel:hover>div.more.indicator {
-  
+
     transform: translate(0px, 5px);
 }
 
 .interactible-panel:hover>div.indicator>img {
     opacity: 0.67;
-   
+
 }
 
 .interactible-panel:hover>div.indicator>p {
     opacity: 0.67;
             transform: translate(0px, 0px);
-   
+
 }
 
 .interactible-panel>img:first-child {
     filter: blur(50px);
     scale: 1.25;
-    object-fit: cover;   
-    
+    object-fit: cover;
+
 
 }
 
@@ -1987,7 +1917,7 @@ a.interactible-panel:hover{
 
 
     aspect-ratio: 16 / 9;
-} 
+}
 
 .interactible-panel>div:nth-child(3)>*:first-child{
     margin-right: var(--container-margin);
@@ -2024,361 +1954,327 @@ a.interactible-panel:hover{
 
         padding-left: var(--text-margin);
     }
+}
 
-    @media (max-width: 1250px) {
-        button.owl-prev {
-            margin-left: -5px;
-        }
+@media (max-width: 1250px) {
+    button.owl-prev {
+        margin-left: -5px;
+    }
 
+    button.owl-next {
+        margin-right: -5px;
+    }
+}
 
-        button.owl-next {
-            margin-right: -5px;
-        }
+@media (max-width: 1100px) {
+    .banner-foreground h1 {
+        font-size: 35px;
+    }
 
+    .banner-foreground h2 {
+        font-size: 20px;
+    }
+}
 
-        @media (max-width: 1100px) {
+@media (max-width: 880px) {
+    video{
+        height: unset !important;
+        width: 100% !important;
+    }
 
-            .banner-foreground h1 {
-                font-size: 35px;
-            }
+    .image-cards.direction-on-size>div,
+    .image-cards.direction-on-size>div>a>div {
 
-            .banner-foreground h2 {
-                font-size: 20px;
-            }
+        width: 100%;
 
-            @media (max-width: 880px) {
+    }
+    .main-content {
+        min-height: calc(100dvh - var(--toolbar-height) - var(--page-padding)*2 - var(--container-margin)*2 - var(--tab-height));
+    }
 
+    .webbar {
 
-                video{
-                    height: unset !important;
-                    width: 100% !important;
-                }
+        align-items: center;
+    }
 
-                .image-cards.direction-on-size>div,
-                .image-cards.direction-on-size>div>a>div {
+    .webbar>div {
 
-                   width: 100% !important;
+        padding-left: calc(var(--toolbar-height) - var(--button-padding-vertical) + var(--text-margin));
+    }
 
-                }
-                .main-content {
-                    min-height: calc(100dvh - var(--toolbar-height) - var(--page-padding)*2 - var(--container-margin)*2 - var(--tab-height));
-                }
-
-                .webbar {
-
-                    align-items: center;
-                }
-
-                .webbar>div {
-
-
-                    padding-left: calc(var(--toolbar-height) - var(--button-padding-vertical) + var(--text-margin));
-                }
-
-                #theme {
-                    height: var(--tab-small-height);
-
-                }
-
-                .include-my-head {
-                    margin-top: 0px !important;
-                }
-
-                
-                .medium-image {
-
-                    margin-right: auto;
-                    margin-left: auto;
-                }
-
-                
-                .vertical-image,
-                .medium-image {
-
-                    margin-bottom: 15px;
-
-                }
-
-                .vertical-image {
-                    margin-right: 0px !important;
-                }
-
-
-
-                .margin-on-size {
-                    margin-right: 0px;
-                    margin-bottom: 25px;
-                }
-
-
-                .large-image-container {
-                    display: block;
-                    align-self: center;
-                }
-
-                .interactible-panel > div:nth-child(3) > *:first-child {
-                    align-self: center !important;
-                    margin-right: 0px !important;
-                    margin-top: var(--container-margin);
-                }
-
-                .interactible-panel > div:nth-child(3){
-                    flex-direction: column-reverse !important;
-                }
-
-                .main-scroll-area {
-                    height: calc(100dvh - var(--toolbar-height) - var(--tab-height));
-                }
-
-                .banner>img {
-                    height: calc(100dvh - var(--toolbar-height) - var(--arrow-height) - var(--tab-height) + 4vh);
-                }
-
-                .banner {
-                    height: calc(100dvh - var(--toolbar-height) - var(--arrow-height) - var(--tab-height));
-                }
-
-                .direction-on-size-3,
-                .direction-on-size {
-                    flex-direction: column;
-                }
-
-                .tab-layout {
-                    margin-left: auto;
-                    margin-right: auto;
-                    height: var(--tab-height);
-                    flex: unset;
-                }
-
-                .banner-foreground>div.image-container {
-                    display: flex !important;
-
-                    margin-left: var(--container-margin);
-                    margin-right: var(--container-margin);
-                    min-width: 0px !important;
-
-                    justify-self: stretch !important;
-
-
-                    flex: 0 1 auto;
-                    overflow: auto;
-
-                    height: auto !important;
-                }
-
-
-                .banner-foreground>div.image-container>img {
-
-                    width: 100% !important;
-                    height: auto !important;
-                    min-height: 0px !important;
-                    justify-self: stretch !important;
-
-                }
-
-
-                .banner-foreground>div:not(.image-container) {
-                    margin-left: var(--container-margin);
-                    margin-right: var(--container-margin);
-                    margin-bottom: 0px;
-                }
-
-                .banner-foreground h1,
-                .banner-foreground h2 {
-                    text-align: center;
-                }
-
-                .banner-foreground>div {
-                    display: flex;
-                    flex-direction: column;
-                }
-
-
-                .banner-foreground a {
-                    align-self: center;
-                }
-
-                @media (max-width: 546px) {
-
-                    .dialog-header h3 {
-                        font-size: large !important;
-                    }
-
-                    .cards div p {
-                        font-size: medium !important;
-
-                    }
-
-                    .bottombar>div {
-                        flex-direction: column;
-                        align-items: start;
-                    }
-
-                    .main-content {
-                        min-height: calc(100dvh - var(--toolbar-small-height) - var(--page-padding)*2 - var(--container-margin)*2 - var(--tab-small-height));
-                    }
-
-                    .webbar>div {
-
-
-                        padding-left: var(--text-margin);
-                    }
-
-                    #theme {
-                        margin-right: var(--text-margin) !important;
-                        display: flex;
-                        width: calc(var(--toolbar-small-height) - (var(--text-margin) + var(--button-padding-vertical)) * 2);
-                        height: calc(var(--toolbar-small-height) - (var(--text-margin) + var(--button-padding-vertical)) * 2);
-                    }
-
-                    #icon-sun {
-
-                        width: unset !important;
-                        flex: 1 !important;
-
-                    }
-
-                    img {
-                        width: 100%;
-
-                        height: auto;
-                    }
-
-                    .interactible-panel>div>*:first-child,
-                    .interactible-panel .summary-container {
-                        width: 100% !important;
-                        min-width: unset !important;
-                        height: auto !important;
-                    }
-
-                    .interactible-panel>img:nth-child(2) {
-                        width: 95% !important;
-                        min-width: unset !important;
-                   
-                        height: auto !important;
-                    }
-
-                    .tab-layout {
-                        display: none;
-                    }
-
-                    .banner-foreground.jesus {
-                        justify-content: stretch !important;
-                    }
-
-                    .banner-foreground>div.image-container {
-                        margin-bottom: 25px;
-                        margin-top: 25px;
-
-                    }
-
-
-                    .banner-foreground.jesus>div.image-container {
-                        margin-bottom: 0px;
-
-                    }
-
-                    .banner-foreground>div:not(.image-container) {
-                        margin-top: 25px;
-
-                    }
-
-
-                    .banner-foreground.jesus>div:not(.image-container) {
-                        flex: 1;
-                        display: flex !important;
-                        flex-direction: column;
-
-                        justify-content: center !important;
-
-                    }
-
-                    .toolbar {
-                        height: var(--toolbar-small-height) !important;
-                    }
-
-                    .toolbar>h1 {
-                        font-size: x-large;
-                    }
-
-                    .toolbar>img {
-                        width: auto;
-                        height: 35px;
-                        margin-right: 15px;
-                    }
-
-                    .navigationbar-div {
-                        width: 100%;
-                        max-width: 100%;
-                        background-color: var(--surface-color);
-                        display: flex;
-                        justify-items: stretch;
-                        height: var(--tab-small-height);
-                    }
-
-                    .floating-button {
-                        bottom: var(--tab-small-height);
-                    }
-
-                    
-                    .medium-image {
-                        aspect-ratio: 1/1;
-                        width: 100%;
-                        height: 100%;
-                        min-width: 0px;
-                        min-height: 0px;
-                    }
-
-
-                    .main-scroll-area {
-                        height: calc(100dvh - var(--toolbar-small-height) - var(--tab-small-height));
-                    }
-
-                    .banner img {
-                        height: calc(100dvh - var(--toolbar-small-height) - var(--tab-small-height) - var(--arrow-height) + 4vh);
-                    }
-
-                    .banner {
-                        height: calc(100dvh - var(--toolbar-small-height) - var(--tab-small-height) - var(--arrow-height));
-                    }
-
-                    .tab {
-                        display: flex;
-                        font-size: 13px !important;
-                        padding-left: 10px;
-                        padding-right: 10px;
-                        flex: 1;
-                        text-wrap: wrap;
-                    }
-
-                    .direction-on-size-3 {
-                        flex-direction: row;
-                        position: relative;
-                    }
-
-                    .banner h1 {
-                        font-size: 30px;
-                    }
-
-                    .banner h2 {
-                        font-size: 20px;
-                    }
-
-                    .interactible-panel{
-                        --padding-size: calc((100dvw - 100%)/2);
-                        --margin-size: calc(var(--padding-size)*-1);
-                        margin-left: var(--margin-size);
-                        margin-right: var(--margin-size);
-                        padding-left: var(--padding-size);
-                        padding-right: var(--padding-size);
-                    }
-                }
-            }
-        }
-
+    #theme {
+        height: var(--tab-small-height);
 
     }
 
+    .include-my-head {
+        margin-top: 0px;
+    }
+
+    .medium-image {
+
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .vertical-image,
+    .medium-image {
+
+        margin-bottom: 15px;
+
+    }
+
+    .vertical-image {
+        margin-right: 0px !important;
+    }
+
+    .margin-on-size {
+        margin-right: 0px;
+        margin-bottom: 25px;
+    }
+
+    .large-image-container {
+        align-self: center;
+    }
+
+    .interactible-panel > div:nth-child(3) > *:first-child {
+        align-self: center !important;
+        margin-right: 0px !important;
+        margin-top: var(--container-margin);
+    }
+
+    .interactible-panel > div:nth-child(3){
+        flex-direction: column-reverse !important;
+    }
+
+    .main-scroll-area {
+        height: calc(100dvh - var(--toolbar-height) - var(--tab-height));
+    }
+
+    .banner>img {
+        height: calc(100dvh - var(--toolbar-height) - var(--arrow-height) - var(--tab-height) + 4vh);
+    }
+
+    .banner {
+        height: calc(100dvh - var(--toolbar-height) - var(--arrow-height) - var(--tab-height));
+    }
+
+    .direction-on-size-3,
+    .direction-on-size {
+        flex-direction: column;
+    }
+
+    .tab-layout {
+        margin-left: auto;
+        margin-right: auto;
+        height: var(--tab-height);
+        flex: unset;
+    }
+
+    .banner-foreground>div.image-container {
+        margin-left: var(--container-margin);
+        margin-right: var(--container-margin);
+        min-width: 0px;
+
+        justify-self: stretch;
+
+        flex: 0 1 auto;
+        overflow: auto;
+
+        height: auto;
+    }
+
+    .banner-foreground>div.image-container>img {
+
+        width: 100%;
+        height: auto;
+        min-height: 0px;
+        justify-self: stretch;
+
+    }
+
+    .banner-foreground>div:not(.image-container) {
+        margin-left: var(--container-margin);
+        margin-right: var(--container-margin);
+        margin-bottom: 0px;
+    }
+
+    .banner-foreground h1,
+    .banner-foreground h2 {
+        text-align: center;
+    }
+
+    .banner-foreground>div {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .banner-foreground a {
+        align-self: center;
+    }
+}
+
+@media (max-width: 546px) {
+    .dialog-header h3 {
+        font-size: large;
+    }
+
+    .cards div p {
+        font-size: medium;
+
+    }
+
+    .bottombar>div {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .main-content {
+        min-height: calc(100dvh - var(--toolbar-small-height) - var(--page-padding)*2 - var(--container-margin)*2 - var(--tab-small-height));
+    }
+
+    .webbar>div {
+
+        padding-left: var(--text-margin);
+    }
+
+    #theme {
+        margin-right: var(--text-margin);
+        width: calc(var(--toolbar-small-height) - (var(--text-margin) + var(--button-padding-vertical)) * 2);
+        height: calc(var(--toolbar-small-height) - (var(--text-margin) + var(--button-padding-vertical)) * 2);
+    }
+
+    #icon-sun {
+
+        width: unset;
+        flex: 1;
+
+    }
+
+    img {
+        width: 100%;
+
+        height: auto;
+    }
+
+    .interactible-panel>div>*:first-child,
+    .interactible-panel .summary-container {
+        width: 100% !important;
+        min-width: unset !important;
+        height: auto !important;
+    }
+
+    .interactible-panel>img:nth-child(2) {
+        width: 95% !important;
+        min-width: unset !important;
+
+        height: auto !important;
+    }
+
+    .tab-layout {
+        display: none;
+    }
+
+    .banner-foreground.jesus {
+        justify-content: stretch;
+    }
+
+    .banner-foreground>div.image-container {
+        margin-bottom: 25px;
+        margin-top: 25px;
+
+    }
+
+    .banner-foreground.jesus>div.image-container {
+        margin-bottom: 0px;
+
+    }
+
+    .banner-foreground>div:not(.image-container) {
+        margin-top: 25px;
+
+    }
+
+    .banner-foreground.jesus>div:not(.image-container) {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+
+        justify-content: center;
+
+    }
+
+    .toolbar {
+        height: var(--toolbar-small-height);
+    }
+
+    .toolbar>h1 {
+        font-size: x-large;
+    }
+
+    .toolbar>img {
+        width: auto;
+        height: 35px;
+        margin-right: 15px;
+    }
+
+    .navigationbar-div {
+        width: 100%;
+        max-width: 100%;
+        background-color: var(--surface-color);
+        display: flex;
+        justify-items: stretch;
+        height: var(--tab-small-height);
+    }
+
+    .floating-button {
+        bottom: var(--tab-small-height);
+    }
+
+    .medium-image {
+        aspect-ratio: 1/1;
+        width: 100%;
+        height: 100%;
+        min-width: 0px;
+        min-height: 0px;
+    }
+
+    .main-scroll-area {
+        height: calc(100dvh - var(--toolbar-small-height) - var(--tab-small-height));
+    }
+
+    .banner img {
+        height: calc(100dvh - var(--toolbar-small-height) - var(--tab-small-height) - var(--arrow-height) + 4vh);
+    }
+
+    .banner {
+        height: calc(100dvh - var(--toolbar-small-height) - var(--tab-small-height) - var(--arrow-height));
+    }
+
+    .tab {
+        font-size: 13px;
+        padding-left: 10px;
+        padding-right: 10px;
+        flex: 1;
+        text-wrap: wrap;
+    }
+
+    .direction-on-size-3 {
+        flex-direction: row;
+        position: relative;
+    }
+
+    .banner h1 {
+        font-size: 30px;
+    }
+
+    .banner h2 {
+        font-size: 20px;
+    }
+
+    .interactible-panel {
+        --padding-size: calc((100dvw - 100%)/2);
+    }
 }
 
 .zoomable-image {
@@ -2387,11 +2283,7 @@ a.interactible-panel:hover{
 
 .image-zoom-overlay {
     position: fixed;
-    top: 0;
-    left: 0;
     inset: 0;
-    width: 100vw;
-    height: 100vh;
     width: 100dvw;
     height: 100dvh;
     z-index: 100000;
@@ -2432,14 +2324,6 @@ a.interactible-panel:hover{
     position: absolute;
     top: var(--container-margin);
     right: var(--container-margin);
-    border: none;
-    margin-left: auto !important;
-    padding: var(--button-padding-vertical);
-    margin-bottom: 0px !important;
-    margin-top: 0px !important;
-    margin-right: 0px !important;
-    width: 50px;
-    height: 50px;
 }
 
 .image-zoom-close:hover {
@@ -2448,16 +2332,6 @@ a.interactible-panel:hover{
 
 .image-zoom-close:active {
     background-color: var(--dark-click-background-color) !important;
-}
-
-.image-zoom-close>img {
-    height: 30px !important;
-    width: 30px !important;
-    margin-left: 0px !important;
-    margin-right: 0px !important;
-    margin-top: 0px !important;
-    margin-bottom: 0px !important;
-
 }
 
 .image-zoom-caption {
