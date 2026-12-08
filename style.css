@@ -1,18 +1,18 @@
-@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
 
 @font-face {
     font-family: 'gang-of-three';
-    src: url('fonts/go3v2.ttf') format('truetype');
+    src: url('/fonts/go3v2.ttf') format('truetype');
 }
 
 @font-face {
     font-family: 'lemon-milk';
-    src: url('fonts/LEMONMILK-Bold.otf') format('opentype');
+    src: url('/fonts/LEMONMILK-Bold.otf') format('opentype');
 }
 
 @font-face {
     font-family: 'helvetica-neue';
-    src: url('fonts/HelveticaNeueBlack.otf') format('opentype');
+    src: url('/fonts/HelveticaNeueBlack.otf') format('opentype');
 }
 
 :root {
@@ -194,6 +194,15 @@
     z-index: 99999 !important;
 }
 
+.banner-foreground .tooltip {
+    text-decoration:dotted underline;
+}
+
+.tooltiptext p {
+    margin: 0px;
+    padding: 0px;
+}
+
 .tooltiptext {
     position: absolute;
     pointer-events: none;
@@ -201,6 +210,7 @@
     transition: opacity 0.5s;
     z-index: 99999 !important;
     top: 100%;
+
 
     margin-top: 5px;
 
@@ -211,6 +221,13 @@
 
     padding: var(--text-margin) var(--container-margin);
     border-radius: 5px;
+
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+
+    font-weight: normal !important;
+    text-shadow: none !important;
 }
 
 .tooltip:hover .tooltiptext {
@@ -433,9 +450,6 @@ div {
     align-self: flex-start;
 }
 
-.notbold {
-    font-weight: normal
-}
 
 
 button,
@@ -732,6 +746,10 @@ button.owl-prev:active {
     min-width: 0px;
     height: calc(100% - 100px);
 
+
+}
+
+.icon-banner, .banner-foreground>div.image-container>img {
     animation-name: floatFromRight;
     animation-duration: 1s;
     animation-iteration-count: 1;
@@ -868,13 +886,11 @@ button.owl-prev:active {
 }
 
 .vertical-image,
-.large-image,
 .medium-image {
     margin-right: 25px;
 
 }
 
-.large-image,
 .medium-image {
     max-width: 300px;
     width: 300px;
@@ -895,7 +911,7 @@ button.owl-prev:active {
     max-height: 200px;
 }
 
-.large-image-container>img:not(.large-image) {
+.large-image-container>img {
     width: 300px;
     height: auto;
 }
@@ -906,21 +922,6 @@ button.owl-prev:active {
     display: block;
     align-self: self-start;
 }
-
-.flex-flow {
-    margin-left: auto;
-    margin-right: auto;
-    width: fit-content;
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: center;
-    align-self: center;
-    justify-content: center;
-}
-
-
-
 
 .larger-image {
     display: flex !important;
@@ -1060,7 +1061,6 @@ a.arrow-container:active>.circle {
 
     text-wrap: balance;
     padding: var(--container-small-margin);
-    max-lines: 2;
     text-align: right;
 
 }
@@ -1084,7 +1084,7 @@ a.arrow-container:active>.circle {
     margin-top: var(--text-margin) !important;
     margin-bottom: var(--text-margin) !important;
     border-radius: 100%;
-    transition: background-color, var(--transition-speed);
+    transition: background-color var(--transition-speed);
     margin-right: calc(var(--text-margin) * 2);
 
 }
@@ -1115,15 +1115,6 @@ a.arrow-container:active>.circle {
     padding-right: 10px;
     padding-bottom: 20px !important;
     min-height: calc(100dvh - var(--toolbar-height) - var(--page-padding)*2 - var(--container-margin)*2);
-}
-
-.icon {
-    width: 50px;
-    height: 50px;
-    object-fit: contain;
-    margin-right: 25px;
-    margin-bottom: 10px;
-    margin-top: 10px;
 }
 
 .main-scroll-area {
@@ -1163,6 +1154,14 @@ a.arrow-container:active>.circle {
 
 }
 
+.icon-banner{
+    flex: 0 !important;
+    width: 300px !important;
+    height: 300px !important;
+    vertical-align: middle !important;
+    align-self: center !important;
+}
+
 
 .direction-on-size-3,
 .direction-on-size {
@@ -1200,7 +1199,7 @@ a.arrow-container:active>.circle {
     background-position: 100% 100%, 50% 100%;
     background-repeat: no-repeat;
 
-    color: var(--tolbar-text-color) !important;
+    color: var(--text-color) !important;
     text-decoration: none !important;
 }
 
@@ -1540,7 +1539,6 @@ a.summary-container::before {
     border-radius: var(--border-radius);
     pointer-events: none;
     z-index: 4;
-    transition: border-width var(--transition-speed);
     transition: border var(--transition-speed);
 }
 
@@ -2086,14 +2084,14 @@ a.interactible-panel:hover{
                     margin-top: 0px !important;
                 }
 
-                .large-image,
+                
                 .medium-image {
 
                     margin-right: auto;
                     margin-left: auto;
                 }
 
-                .large-image,
+                
                 .vertical-image,
                 .medium-image {
 
@@ -2318,11 +2316,11 @@ a.interactible-panel:hover{
                         height: var(--tab-small-height);
                     }
 
-                    .floating-bottun {
+                    .floating-button {
                         bottom: var(--tab-small-height);
                     }
 
-                    .large-image,
+                    
                     .medium-image {
                         aspect-ratio: 1/1;
                         width: 100%;
@@ -2467,4 +2465,45 @@ a.interactible-panel:hover{
     text-align: center;
     max-width: min(95vw, 1000px);
     min-height: 1.5em;
+}
+
+/* "Currently:" letters jumping one after another (started from index.html) */
+.bounce-text span {
+    display: inline-block;
+}
+
+.bounce-text span.jump {
+    animation: letter-bounce 0.5s;
+}
+
+@keyframes letter-bounce {
+    0% {
+        transform: translateY(0);
+        animation-timing-function: ease-out;
+    }
+
+    40% {
+        transform: translateY(-10px);
+        animation-timing-function: ease-in;
+    }
+
+    70% {
+        transform: translateY(0);
+        animation-timing-function: ease-out;
+    }
+
+    85% {
+        transform: translateY(-3px);
+        animation-timing-function: ease-in;
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .bounce-text span.jump {
+        animation: none;
+    }
 }

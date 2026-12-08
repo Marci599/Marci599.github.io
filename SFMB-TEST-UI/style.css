@@ -293,10 +293,10 @@ body {
   justify-content: center;
 }
 #stage {
-  --std: url(assets/standee.png);
-  --coin: url(assets/coin.png);
-  --mush: url(assets/mushroom.png);
-  --flags: url(assets/flags.png);
+  --std: url(/SFMB-TEST-UI/assets/standee.png);
+  --coin: url(/SFMB-TEST-UI/assets/coin.png);
+  --mush: url(/SFMB-TEST-UI/assets/mushroom.png);
+  --flags: url(/SFMB-TEST-UI/assets/flags.png);
   position: relative;
   flex: none;
   width: 421px;
@@ -305,11 +305,11 @@ body {
   overflow: hidden;
   user-select: none;
   -webkit-user-select: none;
-  --c1: url(assets/frame-corner-1.png);
-  --c2: url(assets/frame-corner-2.png);
-  --c3: url(assets/frame-corner-3.png);
-  --c4: url(assets/frame-corner-4.png);
-  --stat: url(assets/stat-icons.png);
+  --c1: url(/SFMB-TEST-UI/assets/frame-corner-1.png);
+  --c2: url(/SFMB-TEST-UI/assets/frame-corner-2.png);
+  --c3: url(/SFMB-TEST-UI/assets/frame-corner-3.png);
+  --c4: url(/SFMB-TEST-UI/assets/frame-corner-4.png);
+  --stat: url(/SFMB-TEST-UI/assets/stat-icons.png);
 }
 #vw {
   position: absolute;
@@ -325,7 +325,7 @@ body {
 #bg2 {
   position: absolute;
   inset: -90px;
-  background: url(assets/bg-gallery.png) 0 0/90px 90px;
+  background: url(/SFMB-TEST-UI/assets/bg-gallery.png) 0 0/90px 90px;
   image-rendering: pixelated;
   animation: scr 18s linear infinite;
 }
@@ -914,19 +914,19 @@ body {
 #back,
 #sb {
   left: 8px;
-  --n: url(assets/btn-back.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-back.png);
 }
 #whistle {
   left: 36px; /* next to Back */
-  --n: url(assets/btn-whistle.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-whistle.png);
 }
 #chat {
   right: 62px; /* left of Like */
-  --n: url(assets/btn-comment.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-comment.png);
   display: none;
 }
 #chat:disabled {
-  --n: url(assets/btn-comment-disabled.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-comment-disabled.png);
 }
 .co.ccm #chat {
   display: block; /* only on the card's Comments tab */
@@ -934,10 +934,10 @@ body {
 #ulike {
   right: 35px;
   display: none;
-  --n: url(assets/btn-like.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-like.png);
 }
 #ulike.on {
-  --n: url(assets/btn-like-on.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-like-on.png);
 }
 .co:not(.mine) #ulike {
   display: block;
@@ -945,7 +945,7 @@ body {
 #ctrl {
   right: 8px;
   display: none;
-  --n: url(assets/btn-stages-of-user.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-stages-of-user.png);
 }
 .co #ctrl {
   display: block;
@@ -953,10 +953,10 @@ body {
 #prof {
   right: 89px;
   display: none;
-  --n: url(assets/btn-private.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-private.png);
 }
 #prof.pub {
-  --n: url(assets/btn-public.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-public.png);
 }
 .co.mine #prof {
   display: block;
@@ -968,7 +968,7 @@ body {
 #edit {
   right: 116px;
   display: none;
-  --n: url(assets/btn-edit.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-edit.png);
 }
 .co.mine #edit {
   display: block;
@@ -1120,7 +1120,7 @@ body {
 #ybg {
   position: absolute;
   inset: -90px;
-  background: url(assets/bg-profile.png) 0 0/90px 90px;
+  background: url(/SFMB-TEST-UI/assets/bg-profile.png) 0 0/90px 90px;
   image-rendering: pixelated;
   animation: scr 18s linear infinite;
 }
@@ -1203,23 +1203,23 @@ body {
 }
 #yb {
   left: 8px;
-  --n: url(assets/btn-back.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-back.png);
 }
 #ychat {
   display: none; /* comments are on the card's Comments tab now */
   right: 8px;
-  --n: url(assets/btn-comment.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-comment.png);
 }
 #yeye {
   right: 35px;
-  --n: url(assets/btn-preview.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-preview.png);
 }
 #yprof {
   right: 8px; /* takes the old Likes & comments spot */
-  --n: url(assets/btn-private.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-private.png);
 }
 #yprof.pub {
-  --n: url(assets/btn-public.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-public.png);
 }
 
 /* ==================== Stage World list ==================== */
@@ -1359,23 +1359,23 @@ body {
   image-rendering: pixelated;
 }
 .bdg.d0 {
-  background: url(assets/badge-easy.png);
+  background: url(/SFMB-TEST-UI/assets/badge-easy.png);
 }
 .bdg.d1 {
-  background: url(assets/badge-normal.png);
+  background: url(/SFMB-TEST-UI/assets/badge-normal.png);
 }
 .bdg.d2 {
-  background: url(assets/badge-hard.png);
+  background: url(/SFMB-TEST-UI/assets/badge-hard.png);
 }
 .bdg.d3 {
-  background: url(assets/badge-expert.png);
+  background: url(/SFMB-TEST-UI/assets/badge-expert.png);
   width: 34px;
 }
 .bdg.d4 {
-  background: url(assets/badge-hell.png);
+  background: url(/SFMB-TEST-UI/assets/badge-hell.png);
 }
 .bdg.d5 {
-  background: url(assets/badge-hellplus.png);
+  background: url(/SFMB-TEST-UI/assets/badge-hellplus.png);
 }
 .thw {
   position: relative;
@@ -1389,7 +1389,7 @@ body {
   top: 0;
   width: 26px;
   height: 10px;
-  background: url(assets/theme-smb-label.png);
+  background: url(/SFMB-TEST-UI/assets/theme-smb-label.png);
   image-rendering: pixelated;
   animation: xfA var(--t-theme-crossfade) linear infinite;
 }
@@ -1399,7 +1399,7 @@ body {
   top: 0;
   width: 26px;
   height: 10px;
-  background: url(assets/theme-smb-picture.png);
+  background: url(/SFMB-TEST-UI/assets/theme-smb-picture.png);
   image-rendering: pixelated;
   animation: xfB var(--t-theme-crossfade) linear infinite;
 }
@@ -1447,23 +1447,23 @@ body {
 }
 #wb {
   left: 8px;
-  --n: url(assets/btn-back.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-back.png);
 }
 #wre {
   left: 36px;
-  --n: url(assets/btn-refresh.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-refresh.png);
 }
 #wmy {
   right: 64px;
-  --n: url(assets/btn-my-stages.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-my-stages.png);
 }
 #whash {
   right: 36px;
-  --n: url(assets/btn-contest.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-contest.png);
 }
 #wsrch {
   right: 8px;
-  --n: url(assets/btn-search.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-search.png);
 }
 /* selected Stage World row (last opened stage) */
 .wr:active::before,
@@ -1719,34 +1719,34 @@ body {
 }
 #spb {
   left: 12px;
-  --n: url(assets/btn-back.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-back.png);
 }
 #spplay {
   left: 40px;
-  --n: url(assets/btn-play.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-play.png);
 }
 #spghost {
   left: 68px;
-  --n: url(assets/btn-ghost.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-ghost.png);
 }
 #splike {
   left: 96px;
-  --n: url(assets/btn-like.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-like.png);
 }
 #splike.on {
-  --n: url(assets/btn-like-on.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-like-on.png);
 }
 #spcom {
   left: 124px;
-  --n: url(assets/btn-comment.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-comment.png);
 }
 #spdel {
   left: 152px;
-  --n: url(assets/btn-delete.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-delete.png);
 }
 #spdl {
   left: 180px;
-  --n: url(assets/btn-download.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-download.png);
 }
 #stp:not(.mine) #spdel,
 #stp:not(.mine) #spdl {
@@ -1760,11 +1760,11 @@ body {
 }
 #splike:disabled,
 #pzlike:disabled {
-  --n: url(assets/btn-like-disabled.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-like-disabled.png);
 }
 #spcom:disabled,
 #pzcom:disabled {
-  --n: url(assets/btn-comment-disabled.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-comment-disabled.png);
 }
 .crh {
   position: absolute;
@@ -1824,7 +1824,7 @@ body {
   display: block;
   width: 34px;
   height: 42px;
-  background: url(assets/ability-cards.png) no-repeat;
+  background: url(/SFMB-TEST-UI/assets/ability-cards.png) no-repeat;
   image-rendering: pixelated;
 }
 #pzbot {
@@ -1841,42 +1841,42 @@ body {
 }
 #pzb {
   left: 12px;
-  --n: url(assets/btn-back.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-back.png);
 }
 #pzcont {
   left: 40px;
-  --n: url(assets/btn-play.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-play.png);
 }
 #pzrst {
   left: 68px;
-  --n: url(assets/btn-restart.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-restart.png);
 }
 #pzlike {
   left: 96px;
-  --n: url(assets/btn-like.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-like.png);
 }
 #pzlike.on {
-  --n: url(assets/btn-like-on.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-like-on.png);
 }
 #pzcom {
   left: 124px;
-  --n: url(assets/btn-comment.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-comment.png);
 }
 #pzshow {
   left: 152px;
-  --n: url(assets/btn-showcase.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-showcase.png);
 }
 #pzrec {
   left: 180px;
-  --n: url(assets/btn-records.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-records.png);
 }
 #pzset {
   left: 208px;
-  --n: url(assets/btn-settings.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-settings.png);
 }
 #pzrep {
   left: 236px;
-  --n: url(assets/btn-report.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-report.png);
 }
 #pznote {
   position: absolute;
@@ -2017,10 +2017,10 @@ body {
   top: 134px;
   width: 70px;
   height: 78px;
-  --img: url(assets/commenter-idle.png);
+  --img: url(/SFMB-TEST-UI/assets/commenter-idle.png);
 }
 #cyb .gy.talk {
-  --img: url(assets/commenter-talk.png);
+  --img: url(/SFMB-TEST-UI/assets/commenter-talk.png);
 }
 #cyb .bub {
   position: absolute;
@@ -2047,10 +2047,10 @@ body {
   top: 122px;
   width: 104px;
   height: 90px;
-  --img: url(assets/moderator-neutral.png);
+  --img: url(/SFMB-TEST-UI/assets/moderator-neutral.png);
 }
 #cyy .gy.happy {
-  --img: url(assets/moderator-happy.png);
+  --img: url(/SFMB-TEST-UI/assets/moderator-happy.png);
 }
 #cyy .dg {
   position: absolute;
@@ -2261,27 +2261,27 @@ body {
 }
 #clb {
   left: 12px;
-  --n: url(assets/btn-back.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-back.png);
 }
 #clre {
   left: 40px;
-  --n: url(assets/btn-refresh.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-refresh.png);
 }
 #cllike {
   left: 68px;
-  --n: url(assets/btn-like.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-like.png);
 }
 #cllike.on {
-  --n: url(assets/btn-like-on.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-like-on.png);
 }
 #clcom {
   left: 96px;
-  --n: url(assets/btn-comment.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-comment.png);
 }
 #clnext {
   left: 68px; /* stage packs only, after Retry */
   display: none;
-  --n: url(assets/btn-play.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-play.png);
 }
 #clrm.nx #clnext {
   display: block;
@@ -2426,13 +2426,13 @@ body {
 }
 #sw {
   right: 10px;
-  --n: url(assets/btn-edit.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-edit.png);
 }
 
 /* ==================== Stage World: search & filters dialog ==================== */
 /* position and size of the dialog itself are in script.js (const SFL) */
 #wsrch.on {
-  --n: url(assets/btn-search-on.png); /* orange variant while a search is active */
+  --n: url(/SFMB-TEST-UI/assets/btn-search-on.png); /* orange variant while a search is active */
 }
 #sfd {
   position: absolute;
@@ -2483,21 +2483,21 @@ body {
 }
 #sfcan {
   left: 8px;
-  --n: url(assets/btn-back.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-back.png);
 }
 #sfrst {
   right: 36px;
-  --n: url(assets/btn-refresh.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-refresh.png);
 }
 #sfgo {
   right: 8px;
-  --n: url(assets/btn-search.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-search.png);
 }
 #wmy.on {
-  --n: url(assets/btn-my-stages-on.png); /* green while toggled on */
+  --n: url(/SFMB-TEST-UI/assets/btn-my-stages-on.png); /* green while toggled on */
 }
 #whash.on {
-  --n: url(assets/btn-contest-on.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-contest-on.png);
 }
 #sfs {
   position: absolute;
@@ -2565,7 +2565,7 @@ body {
   display: block;
   width: 26px;
   height: 10px;
-  background: url(assets/theme-smb-label.png);
+  background: url(/SFMB-TEST-UI/assets/theme-smb-label.png);
   image-rendering: pixelated;
 }
 #sfin {
@@ -2639,7 +2639,7 @@ body {
 #sprst {
   left: 68px;
   display: none;
-  --n: url(assets/btn-restart.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-restart.png);
 }
 #stage.k #stp.pstarted #sprst {
   display: block; /* New game only once the pack is In progress / Completed */
@@ -2697,11 +2697,11 @@ body {
 }
 #tgcan {
   left: 12px;
-  --n: url(assets/btn-back.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-back.png);
 }
 #tgok {
   right: 12px;
-  --n: url(assets/btn-submit.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-submit.png);
 }
 
 /* ==================== Comment mode on a player's profile (user gallery card, #stage.cmg) ==================== */
@@ -2916,7 +2916,7 @@ body {
 }
 #socan {
   left: 8px;
-  --n: url(assets/btn-back.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-back.png);
 }
 
 /* ==================== Ghost run popup ==================== */
@@ -3011,7 +3011,7 @@ body {
   top: 29px;
   width: 10.33px;
   height: 36.33px;
-  background: url(assets/ghost-flag@3x.png) 0 0 / 100% 100% no-repeat;
+  background: url(/SFMB-TEST-UI/assets/ghost-flag@3x.png) 0 0 / 100% 100% no-repeat;
   image-rendering: pixelated;
 }
 .ghyou {
@@ -3019,7 +3019,7 @@ body {
   top: 31px;
   width: 23.33px;
   height: 15px;
-  background: url(assets/ghost-you@3x.png) 0 0 / 100% 100% no-repeat;
+  background: url(/SFMB-TEST-UI/assets/ghost-you@3x.png) 0 0 / 100% 100% no-repeat;
   image-rendering: pixelated;
 }
 .ghst {
@@ -3032,12 +3032,12 @@ body {
 }
 #ghcan {
   left: 12px;
-  --n: url(assets/btn-back.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-back.png);
 }
 #ghgo {
   right: 12px;
-  --n: url(assets/btn-play.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-play.png);
 }
 #ghgo:disabled {
-  --n: url(assets/btn-play-disabled.png);
+  --n: url(/SFMB-TEST-UI/assets/btn-play-disabled.png);
 }

@@ -1607,7 +1607,7 @@
   }
   function tagIcons(w) {
     return TAG_ICONS.filter(([t]) => w.tags.includes(t))
-      .map(([, f]) => '<span class="tic" style="background-image:url(assets/' + f + '.png)"></span>')
+      .map(([, f]) => '<span class="tic" style="background-image:url(/SFMB-TEST-UI/assets/' + f + '.png)"></span>')
       .join("");
   }
   (function () {
@@ -3160,7 +3160,7 @@
       d.style.height = fh * GHL.scale + "px";
       const im = document.createElement("div"); // the sprite (see-through when not selected); d draws the red frame
       im.className = "ghi";
-      im.style.backgroundImage = "url(assets/mario-" + (big ? "big" : "small") + ".png)";
+      im.style.backgroundImage = "url(/SFMB-TEST-UI/assets/mario-" + (big ? "big" : "small") + ".png)";
       im.style.backgroundSize = (big ? 612 : 326) * GHL.scale + "px auto";
       im.style.backgroundPosition = -fx * GHL.scale + "px " + -fy * GHL.scale + "px";
       d.appendChild(im);

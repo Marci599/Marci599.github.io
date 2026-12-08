@@ -154,7 +154,7 @@ function ensure_image_zoom_overlay() {
     close_button.setAttribute("type", "button");
     close_button.setAttribute("aria-label", "Close image preview");
     var close_button_icon = document.createElement("img");
-    close_button_icon.src = "media/icons/close.svg";
+    close_button_icon.src = "/media/icons/close.svg";
     close_button_icon.alt = "";
     close_button_icon.setAttribute("aria-hidden", "true");
     close_button.appendChild(close_button_icon);

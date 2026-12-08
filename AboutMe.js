@@ -17,7 +17,7 @@ document.getElementById("about-me").addEventListener("click", (event) => {
     clicks++;
     if(clicks == 5){
         window.alert("You will be redirected to my old site");
-        window.open("old/index.html","_self");
+        window.open("/old/index.html","_self");
     }
 });
 

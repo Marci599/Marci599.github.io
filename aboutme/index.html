@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/x-icon" href="media/icons/favi.webp">
-    <script src="media/logic.js"></script>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="icon" type="image/x-icon" href="/media/icons/favi.webp">
+    <script src="/media/logic.js"></script>
     <title>Marci599's website</title>
 </head>
 
@@ -15,12 +15,12 @@
     <div class="webbar">
         <div class="direction-on-size-3">
             <a href="/" class="layout-horizontal toolbar">
-                <img src="media/icons/logo.webp" alt="Logo" id="logo">
+                <img src="/media/icons/logo.webp" alt="Logo" id="logo">
                 <h1>Marci599's site</h1>
             </a>
             <div class="layout-horizontal tab-layout">
                 <a href="/" class="tab">Home</a>
-                <a href="aboutme" class="tab selected tooltip">About me<span class="tooltiptext">
+                <a href="/aboutme" class="tab selected tooltip">About me<span class="tooltiptext">
                         <ul>
                             <li>Introduction</li>
                             <li>Work experience</li>
@@ -30,7 +30,7 @@
                             <li>Books I read</li>
                         </ul>
                     </span></a>
-                <a href="projects" class="tab tooltip">Projects<span class="tooltiptext">
+                <a href="/projects" class="tab tooltip">Projects<span class="tooltiptext">
                         <ul>
                             <li>Short story</li>
                             <li>Some of my programs</li>
@@ -40,12 +40,12 @@
                             <li>Some graphics I made</li>
                         </ul>
                     </span></a>
-                <a href="contact" class="tab">Contact</a>
+                <a href="/contact" class="tab">Contact</a>
             </div>
         </div>
         <a id="theme" href="javascript:toggle_theme();">
-            <img id="icon-moon" src="media/icons/moon.svg">
-            <img id="icon-sun" src="media/icons/sun.svg">
+            <img id="icon-moon" src="/media/icons/moon.svg">
+            <img id="icon-sun" src="/media/icons/sun.svg">
         </a>
     </div>
 
@@ -56,32 +56,29 @@
 
                     <h3 id="about-me">Introduction</h3>
 
-                    <p>Hi! I am Márton Barnabás Katona, <span id="age"></span> years old. I was born in Hungary and
-                        went to elementary school in Budaörs. Later, I studied in the one and only <a href="https://www.puskas.hu/100/" target="_blank">BMSZC Puskás Tivadar Technical School of
-                            Telecommunications and IT</a>, where I qualified as an <b>IT Systems and Application
-                            Administrator</b>. I moved to
-                        Graz, Austria recently.</p>
+                    <p>Hi! I am Márton Barnabás Katona, <span id="age"></span> years old. I was born in Hungary and moved to
+                     Austria a few years ago.</p>
                     <p>Most of my free time is dedicated to programming since my childhood, but my hobbies also include
-                        image editing, graphic design, UI & UX design, video editing, animating and of course
-                        video games. You can find examples of my work on the <a href="projects">Projects</a> tab. If you
+                        image editing, graphic design, UI & UX design, video editing, animating and of course somertimes
+                        video games... You can find examples of my work on the <a href="/projects">Projects</a> tab. If you
                         are interested you can <a href="https://www.fiverr.com/marci599" target="_blank">commission me
-                            on Fiverr</a> or <a href="contact">reach me directly</a>.</p>
+                            on Fiverr</a> or <a href="/contact">reach me directly</a>.</p>
                     <p>In the near future, I would like to find a job in an IT company. I know myself as a person who always sets big plans and
                         does everything to make them into reality.</p>
 
                     <div class="list">
-                        <a href="projects" class="primary">Projects</a>
-                        <a href="contact" class="button">Contact</a>
-                        <a href="https://github.com/Marci599" class="button" target="_blank">GitHub<img src="media/icons/out.svg"></a>
+                        <a href="/projects" class="primary">Projects</a>
+                        <a href="/contact" class="button">Contact</a>
+                        <a href="https://github.com/Marci599" class="button" target="_blank">GitHub<img src="/media/icons/out.svg"></a>
                     </div>
                 
       
 
             <h3 id="workexperience">Work experience</h3>
             <div class="direction-on-size">
-                <img src="media/one_logo_h600.webp" alt="One Magyarország logo" class="medium-image">
+                <img src="/media/one_logo_h600.webp" alt="One Magyarország logo" class="medium-image">
                 <div>
-                    <h4>One Solutions - Invitech ICT Services Kft. / 2025</h4>
+                    <h4><a href="https://www.one.hu/kozep-nagyvallalatok" target="_blank">One Solutions - Invitech ICT Services Kft. / 2025</a></h4>
                     <p>Participated in a dual training program as an IT Support and End-User Management Intern at
                         One Solutions, based at MOL
                         Campus (Hungarian Oil and Gas PLC headquarters).</p>
@@ -98,30 +95,62 @@
                     </ul>
                 </div>
             </div>
+            <h3 id="studies">Studies</h3>
+            <div class="direction-on-size" style="margin-bottom: 15px;">
+                <img src="/media/puskas_logo.png" alt="Puskás Tivadar logo" class="medium-image">
+                <div>
+                    <h4><a href="https://www.puskas.hu/" target="_blank">BMSZC Puskás Tivadar Technical School of Telecommunications and IT / 2020 - 2025</a></h4>
+                    <p>IT Systems and Application Administrator</p>
+
+                <ul>
+                    <li>Learned to design, install and run small and medium-sized networks, both in a team and independently</li>
+                    <li>Gained experience keeping on-site and cloud-based network devices, servers, workstations and applications running and up to date</li>
+                    <li>Installed and configured firewalls and antivirus software, and managed virtualized server environments</li>
+                    <li>Used programming skills for application and web tasks, running web servers and managing databases</li>
+                    <li>Practiced supporting colleagues with applications and communicating on technical topics in both Hungarian and English</li>
+                </ul>
+
+                </div>
+            </div>
+            <div class="direction-on-size">
+                <img src="/media/banner_logo.webp" alt="USTP logo" class="medium-image">
+                <div>
+                    <h4><a href="https://www.ustp.at/en/study-programmes/media-digital-technologies/creative-computing" target="_blank">University of Applied Sciences St. Pölten / 2026 -</a></h4>
+                    <p>Bachelor's degree in Creative Computing</p>
+                    <ul>
+                        <li>Learning to plan, design and program human-computer interfaces, with a focus on user interface and UX design</li>
+                        <li>Exploring how AI can be built into interactive applications, from smart, data-driven interfaces to AI-assisted user experiences</li>
+                        <li>Developing web applications in JavaScript, as well as native mobile apps</li>
+                        <li>Building augmented and virtual reality experiences in C# with Unity</li>
+                        <li>Creating the backends that data-driven and AI-powered interfaces rely on, and exploring game design</li>
+                        <li>Working on hands-on projects with access to devices, studios and labs</li>
+                    </ul>
+                </div>
+            </div>
             <div class="personal-border">
                 <span>Personal stuff</span>
             </div>
             <h3 id="socials">Socials</h3>
             <div class="chip-group">
-                <button id="youtube-chip"><img src="media/icons/youtube_flat.svg">YouTube</button>
-                <a href="https://www.tiktok.com/@k_marci599" target="_blank"><img src="media/icons/tiktok.svg">TikTok</a>
-                <a href="https://twitter.com/K_Marci599" target="_blank"><img src="media/icons/x.svg">X</a>
+                <button id="youtube-chip"><img src="/media/icons/youtube_flat.svg">YouTube</button>
+                <a href="https://www.tiktok.com/@k_marci599" target="_blank"><img src="/media/icons/tiktok.svg">TikTok</a>
+                <!-- <a href="https://twitter.com/K_Marci599" target="_blank"><img src="/media/icons/x.svg">X</a> -->
                 <!--<a href="https://bsky.app/profile/marci599.bsky.social" target="_blank"><img
-                        src="media/icons/bluesky.svg">Bluesky</a>-->
-                <a href="https://www.reddit.com/user/Big_Nefariousness269" target="_blank"><img src="media/icons/reddit.svg">Reddit</a>
-                <a href="https://github.com/Marci599" target="_blank"><img src="media/icons/github.svg">GitHub</a>
-                <a href="https://play.google.com/store/apps/dev?id=5632047545523684053" target="_blank"><img src="media/icons/play_store.svg">Google Play</a>
-                <a href="https://k-marci599.itch.io/" target="_blank"><img src="media/icons/itchio.svg">itch.io</a>
-                <a href="https://www.linkedin.com/in/marton-barnabas-katona" target="_blank"><img src="media/icons/linkedin_flat.svg">Linkedin</a>
+                        src="/media/icons/bluesky.svg">Bluesky</a>-->
+                <a href="https://www.reddit.com/user/Big_Nefariousness269" target="_blank"><img src="/media/icons/reddit.svg">Reddit</a>
+                <a href="https://github.com/Marci599" target="_blank"><img src="/media/icons/github.svg">GitHub</a>
+                <a href="https://play.google.com/store/apps/dev?id=5632047545523684053" target="_blank"><img src="/media/icons/play_store.svg">Google Play</a>
+                <a href="https://k-marci599.itch.io/" target="_blank"><img src="/media/icons/itchio.svg">itch.io</a>
+                <a href="https://www.linkedin.com/in/marton-barnabas-katona" target="_blank"><img src="/media/icons/linkedin_flat.svg">Linkedin</a>
             </div>
             <h3 id="games">Favorite games</h3>
 
        
             <a class="interactible-panel" href="https://en.wikipedia.org/wiki/Super_Mario_Galaxy" target="_blank" id="smg">
-                <img src="media/games/smg_bg_h800.webp"/>
-                <img src="media/games/smg_logo_w800.webp" alt="Super Mario Galaxy logo">
+                <img src="/media/games/smg_bg_h800.webp"/>
+                <img src="/media/games/smg_logo_w800.webp" alt="Super Mario Galaxy logo">
                 <div class="direction-on-size">
-                    <img src="media/games/smg_image_w800.webp" alt="Super Mario Galaxy" class="zoomable-image">
+                    <img src="/media/games/smg_image_w800.webp" alt="Super Mario Galaxy" class="zoomable-image">
                     <div>
                         <p>Not only my favorite game to this day, but it was also the very first serious game I played
                             on the Nintendo Wii. I still have the original console and the disc.</p>
@@ -142,15 +171,15 @@
                 </div>
                 <div class="indicator open">
                     <p>Open Wikipedia</p>
-                      <img src="media/icons/out_thin.svg" title="Open details">
+                      <img src="/media/icons/out_thin.svg" title="Open details">
                 </div>
             </a>
 
             <a class="interactible-panel" href="https://en.wikipedia.org/wiki/Rabbids_Go_Home" target="_blank" id="rgh">
-                <img src="media/games/rgh_bg.webp"/>
-                <img src="media/games/rgh_logo_w800.webp" alt="Rabbids Go Home logo">
+                <img src="/media/games/rgh_bg.webp"/>
+                <img src="/media/games/rgh_logo_w800.webp" alt="Rabbids Go Home logo">
                 <div class="direction-on-size">
-                 <img src="media/games/rgh_image_w800.webp" alt="Rabbids Go Home" class="zoomable-image">
+                 <img src="/media/games/rgh_image_w800.webp" alt="Rabbids Go Home" class="zoomable-image">
                     <div>
                         <p>This is a Nintendo Wii platformer game too, but this one was made by Ubisoft.</p>
                         <p>In this game you play with 3 <i>crazy</i> Rabbids from many. The game has quite an interesting (and
@@ -166,15 +195,15 @@
                 </div>
                     <div class="indicator open">
                     <p>Open Wikipedia</p>
-                      <img src="media/icons/out_thin.svg" title="Open details">
+                      <img src="/media/icons/out_thin.svg" title="Open details">
                     </div>
             </a>
 
             <a class="interactible-panel" href="https://2dboy.com/" target="_blank" id="wg">
-                <img src="media/games/wog_bg_h800.webp"/>
-                <img src="media/games/wog_logo_w800.webp" alt="World of Goo logo" class="white-icon">
+                <img src="/media/games/wog_bg_h800.webp"/>
+                <img src="/media/games/wog_logo_w800.webp" alt="World of Goo logo" class="white-icon">
                 <div class="direction-on-size">
-                    <img src="media/games/wog_image.webp" alt="World of Goo" class="zoomable-image">
+                    <img src="/media/games/wog_image.webp" alt="World of Goo" class="zoomable-image">
                     <div>
                         <p>I first started playing this game with my dad on our old XP PC.</p>
                         <p>In this game, you have to use a bunch of strange little goo balls to build bridges, towers
@@ -191,16 +220,16 @@
                 </div>
                     <div class="indicator open">
                     <p>Open publisher</p>
-                      <img src="media/icons/out_thin.svg" title="Open details">
+                      <img src="/media/icons/out_thin.svg" title="Open details">
                     </div>
             </a>
           
 
             <a class="interactible-panel" href="https://store.steampowered.com/app/620/Portal_2/" target="_blank" id="portal">
-                <img src="media/games/portal_bg_h800.webp" alt="" aria-hidden="true">
-                <img src="media/games/portal_logo.webp" alt="Portal 2 logo" class="white-icon">
+                <img src="/media/games/portal_bg_h800.webp" alt="" aria-hidden="true">
+                <img src="/media/games/portal_logo.webp" alt="Portal 2 logo" class="white-icon">
                 <div class="direction-on-size">
-                    <img src="media/games/portal_image_w800.webp" alt="Portal 2" class="zoomable-image">
+                    <img src="/media/games/portal_image_w800.webp" alt="Portal 2" class="zoomable-image">
                     <div>
                         <p>I discovered this game when I was still in elementary school. I don't remember from where,
                             but I really enjoyed it.</p>
@@ -215,15 +244,15 @@
                 </div>
                 <div class="indicator open">
                     <p>Open Steam</p>
-                      <img src="media/icons/out_thin.svg" title="Open details">
+                      <img src="/media/icons/out_thin.svg" title="Open details">
                 </div>
             </a>
 
             <a class="interactible-panel" href="https://www.ea.com/games/plants-vs-zombies/plants-vs-zombies" target="_blank" id="pvz">
-                <img src="media/games/pvz_bg_h800.webp" alt="" aria-hidden="true">
-                <img src="media/games/pvz_logo_w800.webp" alt="Plants vs Zombies logo">
+                <img src="/media/games/pvz_bg_h800.webp" alt="" aria-hidden="true">
+                <img src="/media/games/pvz_logo_w800.webp" alt="Plants vs Zombies logo">
                 <div class="direction-on-size">
-                    <img src="media/games/pvz_image_w800.webp" alt="Plants vs Zombies" class="zoomable-image">
+                    <img src="/media/games/pvz_image_w800.webp" alt="Plants vs Zombies" class="zoomable-image">
                     <div>
                         <p>This was also a game I played a lot with my dad when I was a little.</p>
                         <p>This game is basically a tower defense game fundamentally reimagined. Zombies come from the
@@ -236,15 +265,15 @@
                 </div>
                 <div class="indicator open">
                     <p>Open EA</p>
-                      <img src="media/icons/out_thin.svg" title="Open details">
+                      <img src="/media/icons/out_thin.svg" title="Open details">
                 </div>
             </a>
 
             <a class="interactible-panel" href="https://unknownworlds.com/subnautica/" target="_blank" id="subnautica">
-                <img src="media/games/subnauitca_bg_h800.webp" alt="" aria-hidden="true">
-                <img src="media/games/subnautica_logo_w800.webp" alt="Subnautica logo">
+                <img src="/media/games/subnauitca_bg_h800.webp" alt="" aria-hidden="true">
+                <img src="/media/games/subnautica_logo_w800.webp" alt="Subnautica logo">
                 <div class="direction-on-size">
-                    <img src="media/games/subnautica_image_w800.webp" alt="Subnautica" class="zoomable-image">
+                    <img src="/media/games/subnautica_image_w800.webp" alt="Subnautica" class="zoomable-image">
                     <div>
                         <p>It's a story based 3D survival game. I think this game is one of the reasons I started making my own survival game.
                         </p>
@@ -255,15 +284,15 @@
                 </div>
                 <div class="indicator open">
                     <p>Open publisher</p>
-                      <img src="media/icons/out_thin.svg" title="Open details">
+                      <img src="/media/icons/out_thin.svg" title="Open details">
                 </div>
             </a>
 
             <a class="interactible-panel" href="https://beatsaber.com/" target="_blank" id="bs">
-                <img src="media/games/bs_bg_h800.webp" alt="" aria-hidden="true">
-                <img src="media/games/bs_logo_w800.webp" alt="Beat Saber logo" style="scale: 1.2;">
+                <img src="/media/games/bs_bg_h800.webp" alt="" aria-hidden="true">
+                <img src="/media/games/bs_logo_w800.webp" alt="Beat Saber logo" style="scale: 1.2;">
                 <div class="direction-on-size">
-                    <img src="media/games/beat_saber_image_w800.webp" alt="Beat Saber" class="zoomable-image">
+                    <img src="/media/games/beat_saber_image_w800.webp" alt="Beat Saber" class="zoomable-image">
                     <div>
                         <p>I bought this game as soon as I bought my first VR. I still play it when I have time and the
                             game has some new interesting content</p>
@@ -276,15 +305,15 @@
                 </div>
                 <div class="indicator open">
                     <p>Open publisher</p>
-                      <img src="media/icons/out_thin.svg" title="Open details">
+                      <img src="/media/icons/out_thin.svg" title="Open details">
                 </div>
             </a>
 
             <a class="interactible-panel" href="https://store.steampowered.com/app/387990/Scrap_Mechanic/" target="_blank" id="sm">
-                <img src="media/games/sm_bg_h800.webp" alt="" aria-hidden="true">
-                <img src="media/games/sm_logo.webp" alt="Scrap Mechanic logo">
+                <img src="/media/games/sm_bg_h800.webp" alt="" aria-hidden="true">
+                <img src="/media/games/sm_logo.webp" alt="Scrap Mechanic logo">
                 <div class="direction-on-size">
-                    <img src="media/games/sm_image_w800.webp" alt="Scrap Mechanic" class="zoomable-image">
+                    <img src="/media/games/sm_image_w800.webp" alt="Scrap Mechanic" class="zoomable-image">
                     <div>
                         <p>This is the game I have the most hours in Steam. I still boot it up when it receives updates and play it with friends.</p>
                         <p>Before it was a creative only vehicle and all kinds of complex moving parts building game, but a few years ago they added the survival mode, and they've been developing the game towards a full release ever since. You could compare it to Minecraft a little, but with less mining and much more complex building. The survival story progression is also completely different.</p>
@@ -293,41 +322,33 @@
                 </div>
                 <div class="indicator open">
                     <p>Open Steam</p>
-                      <img src="media/icons/out_thin.svg" title="Open details">
+                      <img src="/media/icons/out_thin.svg" title="Open details">
                 </div>
             </a>
 
             <a class="interactible-panel" href="https://www.minecraft.net/" target="_blank" id="minecraft">
-                <img src="media/games/minecraft_bg.webp" alt="" aria-hidden="true">
-                <img src="media/games/minecraft_logo_w800.webp" alt="Minecraft logo">
+                <img src="/media/games/minecraft_bg.webp" alt="" aria-hidden="true">
+                <img src="/media/games/minecraft_logo_w800.webp" alt="Minecraft logo">
                 <div class="direction-on-size">
-                    <img src="media/games/minecraft_image_w800.webp" alt="Minecraft" class="zoomable-image">
+                    <img src="/media/games/minecraft_image_w800.webp" alt="Minecraft" class="zoomable-image">
                     <div>
                         <p>Nowadays, I play it very rarely, usually with friends when there is something new. I used to
                             play this every single day on the family Xbox360.</p>
-                        <p>I think everyone knows this game. It takes place in a world where everything is built from
-                            cubes. almost everything can be destroyed, placed, moved and, thanks to this, almost
-                            everything can be built in it. It also has survival and creative modes. In survival mode,
-                            your goal is to have a base, equip yourself with the best equipment, and then defeat the
-                            Ender Dragon. Then, of course, you can still collect all kinds of advancements, such as
-                            collect a diamonds, breed animals, etc... In creative mode, you can access all the cubes and
-                            tools and create whatever you want out of them while flying.</p>
-                        <p>The game gets updates almost every year, so you can only get bored after many many years.</p>
                     </div>
                 </div>
                 <div class="indicator open">
                     <p>Open publisher</p>
-                      <img src="media/icons/out_thin.svg" title="Open details">
+                      <img src="/media/icons/out_thin.svg" title="Open details">
                 </div>
             </a>
 
             <h3 id="series">Favorite series</h3>
 
             <a class="interactible-panel" id="bb" href="https://www.imdb.com/title/tt0903747" target="_blank">
-                <img src="media/series/bb_bg_h800.webp" alt="" aria-hidden="true">
-                <img src="media/series/breaking_bad_logo_w800.webp" alt="Breaking Bad logo">
+                <img src="/media/series/bb_bg_h800.webp" alt="" aria-hidden="true">
+                <img src="/media/series/breaking_bad_logo_w800.webp" alt="Breaking Bad logo">
                 <div class="direction-on-size">
-                    <img src="media/series/braking_bad_w800.webp" alt="Breaking Bad" class="zoomable-image">
+                    <img src="/media/series/braking_bad_w800.webp" alt="Breaking Bad" class="zoomable-image">
                     <div>
                         <p>When the last season of Better Call Saul was released the hype for the Breaking Bad universe
                             rose again and everyone was talking about it. I was also very curious about the origins of
@@ -339,15 +360,15 @@
                 </div>
                 <div class="indicator open">
                     <p>Open IMDb</p>
-                      <img src="media/icons/out_thin.svg" title="Open details">
+                      <img src="/media/icons/out_thin.svg" title="Open details">
                 </div>
             </a>
 
             <a class="interactible-panel" id="bcs" href="https://www.imdb.com/title/tt3032476" target="_blank">
-                <img src="media/series/bcs_bg_h800.webp" alt="" aria-hidden="true">
-                <img src="media/series/better_call_saul_logo.svg" alt="Better Call Saul logo">
+                <img src="/media/series/bcs_bg_h800.webp" alt="" aria-hidden="true">
+                <img src="/media/series/better_call_saul_logo.svg" alt="Better Call Saul logo">
                 <div class="direction-on-size">
-                    <img src="media/series/better_call_saul_w800.webp" alt="Better Call Saul" class="zoomable-image">
+                    <img src="/media/series/better_call_saul_w800.webp" alt="Better Call Saul" class="zoomable-image">
                     <div>
                         <p>After watching Breaking Bad and El Camino I knew I had to watch Better Call Saul as well.</p>
                         <p>The trials and tribulations of criminal lawyer Jimmy McGill in the years leading up to and
@@ -358,48 +379,40 @@
                 </div>
                 <div class="indicator open">
                     <p>Open IMDb</p>
-                      <img src="media/icons/out_thin.svg" title="Open details">
+                      <img src="/media/icons/out_thin.svg" title="Open details">
                 </div>
             </a>
 
 
             <a class="interactible-panel" id="mf" href="https://www.youtube.com/playlist?list=PLZRRxQcaEjA4qyEuYfAMCazlL0vQDkIj2" target="_blank">
-                <img src="media/series/mf_bg.webp" alt="" aria-hidden="true">
-                <img src="media/series/mind_field_logo.webp" alt="Mind Field logo">
+                <img src="/media/series/mf_bg.webp" alt="" aria-hidden="true">
+                <img src="/media/series/mind_field_logo.webp" alt="Mind Field logo">
                 <div class="direction-on-size">
-                    <img src="media/series/mind_field_w800.webp" alt="Mind Field" class="zoomable-image">
+                    <img src="/media/series/mind_field_w800.webp" alt="Mind Field" class="zoomable-image">
                     <div>
-                        <p>One time YouTube just recommended me this series out of nowhere.</p>
-                        <p>Mind Field is created and presented by the creator of the YouTube channel Vsauce. This is a
-                            documentary-style series which focuses on aspects of human behavior, particularly the brain
-                            and the influences of consciousness. Every episode contains one or more experiments, in
-                            which either volunteers or Stevens himself participates</p>
-                        <p>Overall I found it really enjoyable and thought-provoking. It was worth the time.</p>
+                        <p>One time YouTube just recommended me this series out of nowhere. Overall I found it really enjoyable and thought-provoking. It was worth the time.</p>
+
                     </div>
                 </div>
                 <div class="indicator open">
                     <p>Open YouTube</p>
-                      <img src="media/icons/out_thin.svg" title="Open details">
+                      <img src="/media/icons/out_thin.svg" title="Open details">
                 </div>
             </a>
 
             <a class="interactible-panel" id="sg" href="https://www.imdb.com/title/tt10919420" target="_blank">
-                <img src="media/series/sg_bg_h800.webp" alt="" aria-hidden="true">
-                <img src="media/series/squid_game_logo.svg" alt="Squid Game logo" class="black-icon">
+                <img src="/media/series/sg_bg_h800.webp" alt="" aria-hidden="true">
+                <img src="/media/series/squid_game_logo.svg" alt="Squid Game logo" class="black-icon">
                 <div class="direction-on-size">
-                    <img src="media/series/squid_game_w800.webp" alt="Squid Game" class="zoomable-image">
+                    <img src="/media/series/squid_game_w800.webp" alt="Squid Game" class="zoomable-image">
                     <div>
                         <p>Main reason I watched it was because of the hype, but then it turned out really
                             thought-provoking.</p>
-                        <p>Hundreds of cash-strapped players accept a strange invitation to compete in children's games.
-                            Inside, a tempting prize awaits with deadly high stakes: a survival game that has a whopping
-                            45.6 billion-won prize at stake.</p>
-                        <p>I liked it!</p>
                     </div>
                 </div>
                 <div class="indicator open">
                     <p>Open IMDb</p>
-                      <img src="media/icons/out_thin.svg" title="Open details">
+                      <img src="/media/icons/out_thin.svg" title="Open details">
                 </div>
             </a>
 
@@ -411,7 +424,7 @@
                 <div style="flex: 1;" class="margin-on-size">
                     <h4 id="attwn">And Then There Were None</h4>
                     <div class="direction-on-size">
-                        <img src="media/books/and_then_there_were_none_w600.webp" alt="And Then There Were None" class="vertical-image zoomable-image">
+                        <img src="/media/books/and_then_there_were_none_w600.webp" alt="And Then There Were None" class="vertical-image zoomable-image">
                         <div>
                             <p>This book was mentadory to read in school, but this was the second book in my life that I
                                 enjoyed</p>
@@ -419,14 +432,14 @@
                                 invitation, but their hosts, Mr and Mrs Owen, have not yet arrived. Slowly everyone dies
                                 exactly as it's written in a children's song, one by one, but no one knows who is the
                                 impostor.</p>
-                            <p>A very well written book, I was nervous the whole time.</p>
+                            <p>A very well written book, I remember I was nervous the whole time.</p>
                         </div>
                     </div>
                 </div>
                 <div style="flex: 1;">
                     <h4 id="tsp">The Silent Patient</h4>
                     <div class="direction-on-size">
-                        <img src="media/books/the_silent_patient_w600.webp" alt="The Silent Patient" class="vertical-image zoomable-image">
+                        <img src="/media/books/the_silent_patient_w600.webp" alt="The Silent Patient" class="vertical-image zoomable-image">
                         <div>
                             <p>A friend of mine recommended this book. This was the very first one I read through in my
                                 life by myself...</p>
@@ -450,16 +463,16 @@
     </div>
     <div class="layout-horizontal navigationbar-div">
         <a href="/" class="tab">Home</a>
-        <a href="aboutme" class="tab selected">About me</a>
-        <a href="projects" class="tab">Projects</a>
-        <a href="contact" class="tab">Contact</a>
+        <a href="/aboutme" class="tab selected">About me</a>
+        <a href="/projects" class="tab">Projects</a>
+        <a href="/contact" class="tab">Contact</a>
     </div>
     <dialog>
 
         <div class="dialog-header">
-            <img src="media/icons/youtube.svg">
+            <img src="/media/icons/youtube.svg">
             <h3>YouTube channels</h3>
-            <button id="dialog-close-button"><img src="media/icons/close.svg"></button>
+            <button id="dialog-close-button"><img src="/media/icons/close.svg"></button>
         </div>
 
         <div class="cards vertical">
@@ -489,8 +502,8 @@
             </a>
         </div>
     </dialog>
-    <script src="AboutMe.js"></script>
-    <script src="Theme.js"></script>
+    <script src="/AboutMe.js"></script>
+    <script src="/Theme.js"></script>
 </body>
 
 </html>
