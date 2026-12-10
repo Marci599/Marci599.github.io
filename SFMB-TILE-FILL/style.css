@@ -197,7 +197,7 @@ input[type="checkbox"] {
 
 .slots {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
 }
 .slot {
@@ -225,10 +225,11 @@ input[type="checkbox"] {
   display: block;
 }
 .pv {
-  height: 170px;
+  height: 260px;
   border-radius: 5px;
   background: repeating-conic-gradient(#cbb9a4 0 25%, #e6d8c5 0 50%) 0 0/16px 16px;
   display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
   place-items: center;
   overflow: hidden;
   color: var(--soft);
@@ -280,7 +281,7 @@ input[type="checkbox"] {
   flex-wrap: wrap;
   margin-top: 14px;
 }
-@media (max-width: 560px) {
+@media (max-width: 760px) {
   .slots {
     grid-template-columns: minmax(0, 1fr);
   }
