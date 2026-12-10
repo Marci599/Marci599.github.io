@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mosaic Tileset Fill</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="/SFMB-TILE-FILL/style.css" />
+  </head>
+  <body>
+    <section class="sky">
+      <div class="in">
+        <div class="tools" id="tools">
+          <div class="grp" role="group" aria-label="Tool" id="tl"></div>
+          <div class="grp" role="group" aria-label="History and zoom">
+            <button id="undo">Undo</button><button id="redo">Redo</button>
+            <button class="ic" id="zo" aria-label="Zoom out">−</button><span id="zl">2×</span
+            ><button class="ic" id="zi" aria-label="Zoom in">+</button>
+          </div>
+          <div class="grp chk">
+            <label><input type="checkbox" id="fillon" checked />Fill</label
+            ><label><input type="checkbox" id="xray" />Show the whole texture</label>
+          </div>
+        </div>
+        <div class="wrap">
+          <div id="frame">
+            <canvas id="cv" tabindex="0" aria-label="Stage. Click or drag to paint tiles."></canvas>
+          </div>
+          <div id="vb" class="bar" aria-hidden="true"><i></i></div>
+          <div id="hb" class="bar" aria-hidden="true"><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="earth">
+      <div class="in">
+        <div class="slots" id="slots"></div>
+        <div class="reset">
+          <button id="sample">Load sample stage</button><button id="empty">Clear stage</button>
+        </div>
+      </div>
+    </section>
+
+    <script src="/SFMB-TILE-FILL/script.js"></script>
+  </body>
+</html>
