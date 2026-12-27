@@ -7,7 +7,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/style.css">
     <link rel="icon" type="image/x-icon" href="/media/icons/favi.webp">
-    <link rel="stylesheet" href="/owl.carousel.css">
     <title>Puskas 2020b 12.B</title>
 </head>
 
@@ -79,7 +78,7 @@
                         <p>In the end, we still came in second place by seven votes, and last year's winners took the
                             trophy again...</p>
             <h3 class="carousel-title">Posters</h3>
-            <div class="bd-grid owl-carousel">
+            <div class="bd-grid carousel">
                 <div class="summary-container">
                     <h2>Slogan</h2>
                     <img src="/media/class/11b/posters/slogan_h600.webp" alt="Slogan" class="keep-aspect-ratio zoomable-image">
@@ -97,7 +96,7 @@
                 </div>
             </div>
             <h3 class="carousel-title">Campaign videos</h3>
-            <div class="bd-grid owl-carousel">
+            <div class="bd-grid carousel">
                 <a class="summary-container" href="https://www.youtube.com/watch?v=L8Cf4q2i0qM" target="_blank">
                     <img src="https://img.youtube.com/vi/L8Cf4q2i0qM/mqdefault.jpg"></img>
                     <h3>Puskás 11. b | Kampányvideó | Hírek</h3>
@@ -141,35 +140,8 @@
     </div>
     <script src="/Theme.js"></script>
 
-    <!-- Jquery CDN  -->
-    <script src="https://code.jquery.com/jquery-3.6.0.js" integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+    <script src="/carousel.js"></script>
 
-    <!-- Owl Slider  -->
-    <script src="/owl.carousel.js"></script>
-
-    <script>
-        $('.owl-carousel').owlCarousel({
-            loop: true,
-            nav: true,
-            margin: 15,
-            items: 3,
-            autoplay: true,
-            autoplayTimeout: 5000,
-            autoplayHoverPause: true,
-            dots: false,
-            responsive: {
-                0: {
-                    items: 1
-                },
-                700: {
-                    items: 2
-                },
-                1000: {
-                    items: 3
-                }
-            }
-        })
-    </script>
 </body>
 
 </html>

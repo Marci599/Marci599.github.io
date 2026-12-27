@@ -7,7 +7,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/style.css">
     <link rel="icon" type="image/x-icon" href="/media/icons/favi.webp">
-    <link rel="stylesheet" href="/owl.carousel.css">
     <title>Marci599's website</title>
 </head>
 
@@ -278,7 +277,7 @@
                font-family: helvetica-neue;
                text-transform:uppercase;">Puskás class<br>graduation board</h4>
                 <div class="direction-on-size">
-                    <div class="bd-grid owl-carousel owl-single">
+                    <div class="bd-grid carousel carousel-single">
                         <div class="summary-container">
                             <img src="/media/board/retouch_h600.webp" alt="Retouching (no generative AI used)" class="keep-aspect-ratio zoomable-image">
                             <div>
@@ -319,7 +318,7 @@
             <h3 id="chipogo">Student newspaper</h3>
             <p style="margin-bottom: var(--text-margin);">An eight-part school newspaper for which I primarily served
                 as the page editor, media designer, and technical editor.</p>
-            <div class="bd-grid owl-carousel">
+            <div class="bd-grid carousel">
                 <a href="https://www.puskas.hu/chipogo_main/Chipogo_2020_xmas.pdf" class="summary-container" target="_blank">
                     <img src="/media/chipogo/1.webp" alt="Chipogo 2020 to 2021 issue one cover" class="keep-aspect-ratio">
                     <img src="/media/chipogo/1.webp" alt="" class="background">
@@ -395,7 +394,7 @@
                     </video>
                     <span class="video-title">Showcase from 2023</span>
                 </div>
-                <div class="bd-grid owl-carousel owl-pair video-carousel">                         
+                <div class="bd-grid carousel carousel-pair video-carousel">                         
                     <a href="https://www.youtube.com/watch?v=Pb6TALlArRA" target="_blank" class="summary-container">
                         <img src="https://img.youtube.com/vi/Pb6TALlArRA/maxresdefault.jpg" alt="Hungarian Former Prime Minister Chika Dance video thumbnail"></img>
                         <h3>Hungarian Former Prime Minister (Viktor Orbán) | Chika Dance</h3>
@@ -451,7 +450,7 @@
                 <a href='https://www.youtube.com/@puskas2020b' target="_blank" class="button" style="margin-bottom:12.5px;">Class Channel<img src="/media/icons/out.svg" alt=""></a>
             </div>
             <h3 id="graphics">Some graphics I have made</h3>
-            <div class="bd-grid owl-carousel">
+            <div class="bd-grid carousel">
                 <div class="summary-container">
                     <img src="/media/projects/collage_h600.webp" alt="College poster" class="keep-aspect-ratio zoomable-image">
                 </div>
@@ -511,64 +510,8 @@
     </div>
     <script src="/Theme.js"></script>
 
-    <!-- Jquery CDN  -->
-    <script src="https://code.jquery.com/jquery-3.6.0.js" integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+    <script src="/carousel.js"></script>
 
-    <!-- Owl Slider  -->
-    <script src="/owl.carousel.js"></script>
-
-    <script>
-  $('.owl-carousel').not('.owl-single').not('.owl-pair').owlCarousel({
-    loop: true,
-    nav: true,
-    margin: 15,
-    items: 3,
-    autoplay: true,
-    autoplayTimeout: 5000,
-    autoplayHoverPause: true,
-    dots: false,
-    responsive: {
-      0: { items: 1 },
-      700: { items: 2 },
-      1000: { items: 3 }
-    }
-  });
-
-
-  $('.owl-single').owlCarousel({
-    loop: true,
-    nav: true,
-    margin: 15,
-    items: 1,
-    autoplay: true,
-    autoplayTimeout: 5000,
-    autoplayHoverPause: true,
-    dots: false,
-    responsive: {
-      0: { items: 1 },
-      700: { items: 1 },
-      1000: { items: 1 }
-    }
-});
-
-  $('.owl-pair').owlCarousel({
-    loop: true,
-    nav: true,
-    margin: 15,
-    items: 2,
-    autoplay: true,
-    autoplayTimeout: 5000,
-    autoplayHoverPause: true,
-    dots: false,
-    responsive: {
-        0: { items: 1 },
-        700: { items: 2 },
-        881: { items: 1 },
-        1150: { items: 2 }
-    }
-});
-
-    </script>
 </body>
 
 </html>

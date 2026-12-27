@@ -609,15 +609,15 @@ button:active,
 
 .primary:hover,
 .secondary:hover,
-button.owl-next:hover,
-button.owl-prev:hover {
+button.carousel-next:hover,
+button.carousel-prev:hover {
     filter: var(--hover-brightness);
 }
 
 .primary:active,
 .secondary:active,
-button.owl-next:active,
-button.owl-prev:active {
+button.carousel-next:active,
+button.carousel-prev:active {
     filter: var(--click-brightness);
 }
 
@@ -920,9 +920,8 @@ button.owl-prev:active {
 a.arrow-container>.circle {
     margin-left: auto;
     margin-right: auto;
-    width: 60px;
-    height: 60px;
-    translate: 0px -5px;
+    width: 50px;
+    height: 50px;
     border-radius: 50%;
     background-color: transparent;
     transition: background-color var(--transition-speed);
@@ -1109,8 +1108,8 @@ a.arrow-container:active>.circle {
 
 .icon-banner{
     flex: 0;
-    width: 300px;
-    height: 300px;
+    width: 250px;
+    height: 250px;
     vertical-align: middle;
     align-self: center;
 }
@@ -1334,7 +1333,7 @@ img {
 
 }
 
-div:not(.image-cards)>div>.summary-container {
+div:not(.image-cards)>div:not(.carousel)>.summary-container {
 
     margin-right: 7.5px !important;
     margin-left: 7.5px !important;
@@ -1342,12 +1341,104 @@ div:not(.image-cards)>div>.summary-container {
 
 }
 
-.owl-carousel,
-.owl-carousel .summary-container {
+/* ---- carousel (see carousel.js) ----
+   .carousel is the scrolling track, its children are the slides.
+   carousel.js wraps it in .carousel-frame and adds the arrows. */
+
+.carousel {
+    --per-view: 1;
+    --carousel-gap: 15px;
+    display: flex;
+    gap: var(--carousel-gap);
+    width: 100%;
+    overflow: hidden;
+    -webkit-tap-highlight-color: transparent;
+    /* keeps the slides' z-index values inside the track, so the arrows stay on top */
+    isolation: isolate;
+    /* the script animates the scrolling itself */
+    scroll-behavior: auto;
+}
+
+@media (min-width: 700px) {
+    .carousel {
+        --per-view: 2;
+    }
+}
+
+@media (min-width: 1000px) {
+    .carousel:not(.carousel-duo, .carousel-pair) {
+        --per-view: 3;
+    }
+}
+
+@media (min-width: 881px) and (max-width: 1149.98px) {
+    .carousel.carousel-pair {
+        --per-view: 1;
+    }
+}
+
+.carousel.carousel-single {
+    --per-view: 1;
+}
+
+.carousel>* {
+    flex: 0 0 var(--slide-width, calc((100% - (var(--per-view) - 1) * var(--carousel-gap)) / var(--per-view)));
+    min-width: 0;
+    align-self: flex-start;
+    scroll-snap-align: start;
+    user-select: none;
+    -webkit-touch-callout: none;
+}
+
+.carousel .summary-container img {
+    display: block;
+    width: 100%;
+}
+
+.carousel.is-ready {
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+}
+
+.carousel.is-ready::-webkit-scrollbar {
+    display: none;
+}
+
+/* snapping is switched off while the arrows animate or the mouse drags */
+.carousel.is-animating,
+.carousel-frame.is-dragging .carousel {
+    scroll-snap-type: none;
+}
+
+.carousel-frame {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+}
+
+.carousel-frame.is-dragging,
+.carousel-frame.is-dragging * {
+    cursor: grabbing;
+}
+
+.carousel-frame .carousel-nav button.carousel-prev,
+.carousel-frame .carousel-nav button.carousel-next {
+    cursor: pointer;
+    user-select: none;
+    background: none;
+    color: inherit;
+    border: none;
+    padding: 0 !important;
+    font: inherit;
+}
+
+.carousel,
+.carousel .summary-container {
     cursor: grab;
-
     width: auto;
-
 }
 
 .direction-on-size>.video-carousel {
@@ -1356,11 +1447,6 @@ div:not(.image-cards)>div>.summary-container {
     max-width: 100%;
 }
 
-
-.owl-carousel .owl-item>.summary-container {
-    margin-left: 0 !important;
-    margin-right: 0 !important;
-}
 
 .featured-video {
     display: inline-block;
@@ -1630,8 +1716,8 @@ a.summary-container:active>img {
 }
 
 
-.owl-carousel .owl-nav button.owl-prev,
-.owl-carousel .owl-nav button.owl-next {
+.carousel-frame .carousel-nav button.carousel-prev,
+.carousel-frame .carousel-nav button.carousel-next {
 
 
     position: absolute;
@@ -1643,8 +1729,8 @@ b {
     font-weight: 500;
 }
 
-.owl-carousel .owl-nav button.owl-prev span,
-.owl-carousel .owl-nav button.owl-next span {
+.carousel-frame .carousel-nav button.carousel-prev span,
+.carousel-frame .carousel-nav button.carousel-next span {
     margin-top: 0px !important;
     font-size: 40px;
     font-weight: 300;
@@ -1739,18 +1825,18 @@ img.keep-aspect-ratio {
     object-fit: contain !important;
 }
 
-button.owl-prev {
+button.carousel-prev {
     margin-left: -16.46px;
 }
 
 
-button.owl-next {
+button.carousel-next {
     right: 0px;
     margin-right: -16.46px;
 }
 
-button.owl-prev,
-button.owl-next {
+button.carousel-prev,
+button.carousel-next {
 
     transition: margin var(--transition-speed), filter var(--transition-speed);
 
@@ -1932,7 +2018,7 @@ a.interactible-panel:hover{
         background-color: var(--surface-color);
 }
 
-.interactible-panel>div>div:first-child:not(.owl-carousel) {
+.interactible-panel>div>div:first-child:not(.carousel, .carousel-frame) {
     border-radius: var(--border-radius);
     overflow: hidden;
 }
@@ -1957,11 +2043,11 @@ a.interactible-panel:hover{
 }
 
 @media (max-width: 1250px) {
-    button.owl-prev {
+    button.carousel-prev {
         margin-left: -5px;
     }
 
-    button.owl-next {
+    button.carousel-next {
         margin-right: -5px;
     }
 }
